@@ -1,0 +1,59 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page_title|default:"Nestora" }} | Nestora</title>
+    <link rel="stylesheet" href="{% static 'css/studio.css' %}">
+</head>
+<body>
+
+<nav class="s-nav">
+    <a class="s-logo" href="/">Nestora<span>DESIGN YOUR DREAM SPACE</span></a>
+
+    <input type="checkbox" id="s-menu-toggle" class="s-menu-toggle">
+    <label for="s-menu-toggle" class="s-nav-toggle">☰ Menu</label>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#room-styles">Explore</a></li>
+        <li><a href="{% url 'studio' %}">Design Studio</a></li>
+        <li><a href="{% url 'budget_planner' %}">Budget Planner</a></li>
+        <li><a href="{% url 'colour_palette' %}">Colour Palette</a></li>
+        <li><a href="{% url 'recommendations' %}">Recommendations</a></li>
+        <li><a href="{% url 'gallery' %}">My Gallery</a></li>
+        <li><a href="{% url 'my_wishlist' %}">Wishlist</a></li>
+    </ul>
+
+    <div class="s-account">
+        {% if user.is_authenticated %}
+            <span>Welcome, {{ user.username }}</span>
+            <a class="s-btn-link" href="{% url 'dashboard' %}">Dashboard</a>
+            <button type="button" id="s-logout">Logout</button>
+        {% else %}
+            <a class="s-btn-link" href="/#login">Login</a>
+            <a class="s-btn-link" href="/#signup">Sign Up</a>
+        {% endif %}
+    </div>
+</nav>
+
+<form id="s-csrf-holder" style="display:none">{% csrf_token %}</form>
+
+<main class="s-wrap">
+    {% if messages %}
+        {% for message in messages %}
+            <div class="s-msg {{ message.tags }}">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+
+    {% block content %}{% endblock %}
+</main>
+
+<footer class="s-footer">
+    <p>© 2026 Nestora. Design Your Dream Space. <a href="/">Back to home</a></p>
+</footer>
+
+<script src="{% static 'js/studio-common.js' %}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Wishlist | Nestora</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f5f0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #5b4636;
+        }
+
+        .wishlist-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .wishlist-card {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .wishlist-card a {
+            color: #8b6245;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>❤️ My Wishlist</h1>
+
+    {% if login_required %}
+
+        <p style="text-align:center;">
+            Please login to view your wishlist.
+        </p>
+        <p style="text-align:center;">
+    <a href="/#login">Login Now</a>
+</p>
+        <p style="text-align:center;">
+            <a href="/">Go to Home</a>
+        </p>
+
+    {% else %}
+
+        {% if wishlist_items %}
+
+            <div class="wishlist-container">
+
+                {% for item in wishlist_items %}
+
+                    <div class="wishlist-card">
+
+                        <h3>{{ item.product_name }}</h3>
+
+                      {% if item.product_image %}
+    <img src="{{ item.product_image }}"
+         alt="{{ item.product_name }}"
+         style="width:200px; height:200px; object-fit:contain; display:block;">
+{% else %}
+    <p>Image not available</p>
+{% endif %}
+
+                        <p>
+                            <a href="{{ item.product_link }}"
+                               target="_blank">
+                                View Product
+                            </a>
+                        </p>
+                        <form method="POST"
+      action="/wishlist/remove/{{ item.id }}/">
+
+    {% csrf_token %}
+
+    <button type="submit">
+        Remove ❤️
+    </button>
+
+</form>
+
+                    </div>
+
+                {% endfor %}
+
+            </div>
+
+        {% else %}
+
+            <p style="text-align:center;">
+                Your wishlist is empty!
+            </p>
+
+        {% endif %}
+
+        <p style="text-align:center;">
+            <a href="/">Back to Home</a>
+        </p>
+
+    {% endif %}
+<script>
+document.querySelectorAll("form").forEach(form => {
+
+    form.addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+        if (!confirm("Are you sure you want to remove this product?")) {
+            return;
+        }
+
+        const response = await fetch(form.action, {
+            method: "POST",
+            headers: {
+                "X-CSRFToken": form.querySelector(
+                    '[name=csrfmiddlewaretoken]'
+                ).value
+            }
+        });
+
+        const data = await response.json();
+
+        alert(data.message);
+
+        if (data.success) {
+            window.location.reload();
+        }
+
+    });
+
+});
+</script>
+</body>
+</html>

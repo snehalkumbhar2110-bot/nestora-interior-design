@@ -1,0 +1,61 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<div class="s-eyebrow">Private to your account</div>
+<h1 class="s-title">My Design Gallery</h1>
+<p class="s-lead">Your uploaded room photos and saved designs. Only you can see them.</p>
+
+<div class="s-row" style="margin-bottom:20px">
+    <a class="s-btn" href="{% url 'studio' %}">+ New design</a>
+    {% if only_fav %}<a class="s-btn alt" href="{% url 'gallery' %}">Show all designs</a>
+    {% else %}<a class="s-btn alt" href="{% url 'gallery' %}?favourites=1">★ Favourites only</a>{% endif %}
+</div>
+
+<div class="s-card">
+    <h2>{% if only_fav %}Favourite designs{% else %}Saved designs{% endif %}</h2>
+    <div class="s-grid">
+    {% for item in designs %}
+        <div class="s-photo-card">
+            <a href="{% url 'design_detail' item.obj.pk %}"><img src="{% url 'private_media' 'design' item.obj.pk %}" alt="{{ item.style_label }} design" loading="lazy"></a>
+            <div class="body">
+                <strong>{{ item.room_label }} · {{ item.style_label }}</strong>
+                <span class="s-badge {% if item.obj.mode == 'ai' %}ai{% endif %}">{{ item.obj.get_mode_display }}</span>
+                <div class="s-row">
+                    <a class="s-btn small" href="{% url 'design_detail' item.obj.pk %}">Open</a>
+                    <a class="s-btn small alt" href="{% url 'design_compare' item.obj.pk %}">Compare</a>
+                    <form method="post" action="{% url 'design_favourite' item.obj.pk %}">{% csrf_token %}<input type="hidden" name="next" value="gallery">
+                        <button class="s-btn small alt" type="submit" title="Toggle favourite">{% if item.obj.is_favourite %}★{% else %}☆{% endif %}</button></form>
+                    <form method="post" action="{% url 'design_delete' item.obj.pk %}" onsubmit="return confirm('Delete this design?');">{% csrf_token %}
+                        <button class="s-btn small danger" type="submit">Delete</button></form>
+                </div>
+            </div>
+        </div>
+    {% empty %}
+        <p class="s-muted">{% if only_fav %}No favourites yet. Open a design and press “Save to favourites”.{% else %}No designs yet. <a href="{% url 'studio' %}">Make your first one.</a>{% endif %}</p>
+    {% endfor %}
+    </div>
+</div>
+
+{% if not only_fav %}
+<div class="s-card">
+    <h2>Uploaded room photos</h2>
+    <div class="s-grid">
+    {% for item in photos %}
+        <div class="s-photo-card">
+            <img src="{% url 'private_media' 'photo' item.obj.pk %}" alt="Your {{ item.room_label }} photo" loading="lazy">
+            <div class="body">
+                <strong>{{ item.room_label }}</strong>
+                <span class="s-muted">{{ item.obj.uploaded_at|date:"d M Y" }}</span>
+                <div class="s-row">
+                    <a class="s-btn small" href="{% url 'studio' %}?photo={{ item.obj.pk }}">Design this room</a>
+                    <form method="post" action="{% url 'photo_delete' item.obj.pk %}" onsubmit="return confirm('Delete this photo and every design made from it?');">{% csrf_token %}
+                        <button class="s-btn small danger" type="submit">Delete</button></form>
+                </div>
+            </div>
+        </div>
+    {% empty %}
+        <p class="s-muted">No photos uploaded yet.</p>
+    {% endfor %}
+    </div>
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,110 @@
+{% extends "studio/base.html" %}
+{% load static %}
+{% block content %}
+<div class="s-eyebrow">Your space, your style</div>
+<h1 class="s-title">Design Studio</h1>
+<p class="s-lead">
+    Add a photo of your room, choose a style and colour, and Nestora makes a design preview of <strong>your own photo</strong>.
+</p>
+
+<div class="s-note">
+    <strong>What this does (and doesn't):</strong>
+    {% if ai_available %}
+        Local AI is switched on: you can tick “Use local AI” to make a real AI image. It can take several minutes on a laptop.
+        Otherwise Nestora makes a <em>colour &amp; mood preview</em>, which recolours the plain walls of your photo and adjusts the lighting mood. It does not add furniture.
+    {% else %}
+        Nestora makes a <em>colour &amp; mood preview</em>: it recolours the plain walls of your photo and adjusts the lighting mood.
+        It does <strong>not</strong> add or change furniture, and it is not AI. (Real local AI can be turned on, see the README.)
+    {% endif %}
+</div>
+
+{% if errors %}
+    <div class="s-errors" role="alert"><ul>{% for e in errors %}<li>{{ e }}</li>{% endfor %}</ul></div>
+{% endif %}
+
+<form class="s-form" method="post" action="{% url 'studio_generate' %}" enctype="multipart/form-data" id="studioForm" data-max-mb="{{ max_mb }}" novalidate>
+    {% csrf_token %}
+
+    <div class="s-card">
+        <h2>1. Your room photo</h2>
+        <div class="s-picker">
+            <button type="button" class="s-btn" id="takePhotoBtn">📷 Take Photo</button>
+            <button type="button" class="s-btn alt" id="galleryBtn">🖼️ Upload from Gallery</button>
+        </div>
+
+        <!-- Two inputs: the camera one opens the phone camera where the browser allows it;
+             on a laptop it simply opens the normal file picker (the fallback). -->
+        <input type="file" id="cameraInput" class="s-hidden-input" accept="image/jpeg,image/png,image/webp" capture="environment" tabindex="-1">
+        <input type="file" id="galleryInput" class="s-hidden-input" accept="image/jpeg,image/png,image/webp" tabindex="-1">
+
+        <p class="s-muted" style="margin-top:10px">JPG, PNG or WEBP, up to {{ max_mb }} MB. Location data is removed from your photo when it is saved.</p>
+
+        <div class="s-preview" id="photoPreview" aria-live="polite">
+            <span id="previewEmpty">Your photo preview will appear here.</span>
+        </div>
+        <div class="s-pick-error" id="pickError" role="alert"></div>
+
+        {% if photos %}
+            <h3 style="margin-top:20px">…or reuse a photo you already uploaded</h3>
+            <div class="s-thumb-pick">
+                {% for p in photos %}
+                    <label>
+                        <input type="radio" name="existing_photo" value="{{ p.pk }}" {% if form.existing_photo == p.pk|stringformat:"s" %}checked{% endif %}>
+                        <img src="{% url 'private_media' 'photo' p.pk %}" alt="Your {{ p.room_type }} photo" loading="lazy">
+                    </label>
+                {% endfor %}
+            </div>
+        {% endif %}
+    </div>
+
+    <div class="s-card">
+        <h2>2. Your preferences</h2>
+
+        <label for="room_type">Room type</label>
+        <select name="room_type" id="room_type" required>
+            <option value="">Choose a room</option>
+            {% for key, label in rooms.items %}
+                <option value="{{ key }}" {% if form.room_type == key %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="style">Interior style</label>
+        <select name="style" id="style" required>
+            <option value="">Choose a style</option>
+            {% for key, data in styles.items %}
+                <option value="{{ key }}" {% if form.style == key %}selected{% endif %}>{{ data.label }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="colour_name">Preferred colour <span class="s-muted">(optional)</span></label>
+        <select name="colour_name" id="colour_name">
+            <option value="">Use the style's own colours</option>
+            {% for c in colours %}
+                <option value="{{ c }}" {% if form.colour_name == c %}selected{% endif %}>{{ c|title }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="budget">Approximate budget in ₹ <span class="s-muted">(optional)</span></label>
+        <input type="text" inputmode="numeric" name="budget" id="budget" placeholder="e.g. 50000" value="{{ form.budget|default:'' }}">
+
+        <label>Furniture and décor you care about <span class="s-muted">(optional)</span></label>
+        <div class="s-checks">
+            {% for pref in preference_choices %}
+                <label><input type="checkbox" name="preferences" value="{{ pref }}" {% if pref in form.preferences %}checked{% endif %}> {{ pref }}</label>
+            {% endfor %}
+        </div>
+
+        {% if ai_available %}
+            <label style="margin-top:18px"><input type="checkbox" name="use_ai" value="1"> Use local AI (slower, needs the optional AI setup)</label>
+        {% endif %}
+    </div>
+
+    <button type="submit" class="s-btn" id="generateBtn">Generate Design</button>
+    <span class="s-muted" id="generateHint" style="margin-left:10px"></span>
+</form>
+{% endblock %}
+
+{% block scripts %}
+{% load static %}
+<script src="{% static 'js/studio.js' %}"></script>
+{% endblock %}

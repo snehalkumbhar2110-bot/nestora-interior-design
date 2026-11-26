@@ -1,0 +1,4731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nestora | Design Your Dream Space</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ede6d8;
+            color: #311b14;
+        }
+
+
+/* ================= NAVBAR ================= */
+
+nav {
+    width: 100%;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 15px;
+    padding: 12px 3%;
+    background: #f8f4ec;
+    border-bottom: 1px solid #d8cbbb;
+}
+
+/* LOGO */
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: bold;
+    color: #311b14;
+    flex-shrink: 0;
+}
+
+.logo span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+/* NAVIGATION LINKS */
+
+nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    list-style: none;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    white-space: nowrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #311b14;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #98745d;
+}
+
+/* ACCOUNT DETAILS */
+
+.nav-account {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.nav-account span {
+    font-size: 11px;
+    color: #654d43;
+}
+
+.nav-account button {
+    padding: 9px 12px;
+    background: #311b14;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.nav-account a {
+    text-decoration: none;
+    color: #311b14;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.nav-account a:hover {
+    color: #98745d;
+}
+
+/* GET STARTED BUTTON */
+
+.nav-account .nav-btn {
+    background: #311b14;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 3px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.nav-account .nav-btn:hover {
+    background: #654d43;
+    color: white;
+}
+
+
+        /* HERO */
+        .hero {
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 7%;
+            gap: 50px;
+        }
+
+        .hero-text {
+            width: 50%;
+        }
+
+        .small-title {
+            letter-spacing: 4px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 68px;
+            line-height: 1.05;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            font-style: italic;
+        }
+
+        .hero p {
+            max-width: 480px;
+            line-height: 1.8;
+            color: #654d43;
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 15px 28px;
+            text-decoration: none;
+            border: 1px solid #311b14;
+        }
+
+        .btn-primary {
+            background: #311b14;
+            color: white;
+        }
+
+        .btn-secondary {
+            color: #311b14;
+        }
+
+        /* HERO IMAGE PLACEHOLDER */
+        .hero-image {
+    width: 45%;
+    height: 480px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+        /* ABOUT */
+        .about {
+            background: #f8f4ec;
+            padding: 90px 7%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .section-text {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            color: #654d43;
+        }
+
+        /* SERVICES */
+        .services {
+            padding: 90px 7%;
+        }
+
+        .services-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: #f8f4ec;
+            padding: 45px 30px;
+            text-align: center;
+            min-height: 250px;
+            border: 1px solid #d8cbbb;
+        }
+
+        .card-number {
+            font-family: Georgia, serif;
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .card h3 {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #654d43;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        /* CTA */
+        .cta {
+            background: #311b14;
+            color: #ede6d8;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .cta h2 {
+            font-family: Georgia, serif;
+            font-size: 45px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            margin-bottom: 30px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: #ede6d8;
+            color: #311b14;
+            padding: 15px 30px;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #24130f;
+            color: #ede6d8;
+            padding: 40px 7%;
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 800px) {
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px 5%;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .nav-account {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+}
+        /* ROOM CATEGORIES */
+
+.rooms {
+    padding: 100px 7%;
+    background: #f8f4ec;
+}
+
+.rooms-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.room-card {
+    background: #ede6d8;
+    border: 1px solid #d8cbbb;
+    transition: 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-8px);
+}
+
+.room-image {
+    height: 260px;
+    display: flex;
+    align-items: flex-end;
+    padding: 22px;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Room Images */
+
+.living {
+    background-image:
+    linear-gradient(rgba(49,27,20,0.15), rgba(49,27,20,0.3)),
+    url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80");
+}
+
+.bedroom {
+    background-image:
+    linear-gradient(rgba(49,27,20,0.15), rgba(49,27,20,0.3)),
+    url("https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80");
+}
+
+.kitchen {
+    background-image:
+    linear-gradient(rgba(49,27,20,0.15), rgba(49,27,20,0.3)),
+    url("https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=700&q=80");
+}
+
+.bathroom {
+    background-image:
+    linear-gradient(rgba(49,27,20,0.15), rgba(49,27,20,0.3)),
+    url("https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80");
+}
+
+.room-content {
+    padding: 25px;
+}
+
+.room-content h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.room-content p {
+    color: #654d43;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.room-content a {
+    text-decoration: none;
+    color: #311b14;
+    font-size: 14px;
+    border-bottom: 1px solid #311b14;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .room-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .room-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* FURNITURE & DECOR */
+
+.furniture {
+    padding: 100px 7%;
+    background: #ede6d8;
+}
+
+.furniture-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.furniture-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.furniture-card {
+    background: #f8f4ec;
+    border: 1px solid #d8cbbb;
+    padding: 35px 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.furniture-card:hover {
+    transform: translateY(-8px);
+}
+
+.furniture-icon {
+    font-size: 45px;
+    margin-bottom: 22px;
+}
+
+.furniture-card h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #311b14;
+    margin-bottom: 12px;
+}
+
+.furniture-card p {
+    color: #654d43;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.furniture-card a {
+    color: #311b14;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid #311b14;
+}
+
+@media (max-width: 1000px) {
+    .furniture-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .furniture-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* GALLERY */
+
+.gallery {
+    padding: 100px 7%;
+    background: #f8f4ec;
+}
+
+.gallery-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 260px;
+    gap: 18px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border: 1px solid #d8cbbb;
+}
+
+.gallery-item.large {
+    grid-column: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+@media (max-width: 800px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item.large {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 260px;
+    }
+
+    .gallery-item.large {
+        grid-column: span 1;
+    }
+}
+/* SMART DESIGN */
+
+.smart-design {
+    padding: 100px 7%;
+    background: #311b14;
+    color: #f8f4ec;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.smart-content .section-title {
+    color: #f8f4ec;
+    margin-bottom: 20px;
+}
+
+.smart-content .section-text {
+    color: #d8cbbb;
+    margin-bottom: 40px;
+}
+
+.smart-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.smart-features span {
+    font-size: 13px;
+    color: #c9b39d;
+}
+
+.smart-features h3 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.smart-features p {
+    color: #d8cbbb;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.smart-button {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #ede6d8;
+    color: #311b14;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.smart-box {
+    background: #f8f4ec;
+    color: #311b14;
+    padding: 35px;
+    border: 1px solid #d8cbbb;
+}
+
+.smart-box-title {
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.budget-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.budget-display span {
+    font-size: 12px;
+    color: #654d43;
+}
+
+.budget-display strong {
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+.budget-line {
+    height: 1px;
+    background: #d8cbbb;
+    margin: 25px 0;
+}
+
+.budget-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 1px solid #e2d9cc;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+    .smart-design {
+        grid-template-columns: 1fr;
+    }
+
+    .smart-features {
+        grid-template-columns: 1fr;
+    }
+}
+/* SMART SUGGESTION FORM */
+
+.suggestion-form {
+    padding: 100px 7%;
+    background: #ede6d8;
+}
+
+.suggestion-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.suggestion-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px;
+    background: #f8f4ec;
+    border: 1px solid #d8cbbb;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #311b14;
+    font-family: Georgia, serif;
+    font-size: 16px;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cdbfaf;
+    background: #fffdf8;
+    color: #654d43;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-group select:focus {
+    border-color: #311b14;
+}
+
+.suggestion-button {
+    margin-top: 10px;
+    padding: 15px 28px;
+    border: none;
+    background: #311b14;
+    color: #f8f4ec;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.suggestion-button:hover {
+    background: #654d43;
+}
+
+@media (max-width: 600px) {
+    .suggestion-card {
+        padding: 25px;
+    }
+}
+/* SUGGESTION RESULT */
+
+.suggestion-result {
+    max-width: 850px;
+    margin: 30px auto 0;
+}
+
+.result-box {
+    padding: 35px;
+    background: #311b14;
+    color: #f8f4ec;
+    border: 1px solid #654d43;
+}
+
+.result-box h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.result-box p {
+    color: #d8cbbb;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.result-box > p {
+    padding: 8px 0;
+    border-bottom: 1px solid #654d43;
+}
+
+.suggestion-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.suggestion-items div {
+    padding: 22px;
+    background: #f8f4ec;
+    color: #311b14;
+}
+
+.suggestion-items span {
+    font-size: 28px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.suggestion-items strong {
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.suggestion-items p {
+    color: #654d43;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    .suggestion-items {
+        grid-template-columns: 1fr;
+    }
+}
+/* SHOP */
+
+.shop {
+    padding: 100px 7%;
+    background: #f8f4ec;
+}
+
+.shop-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.shop-card {
+    background: #ede6d8;
+    border: 1px solid #d8cbbb;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.shop-card:hover {
+    transform: translateY(-8px);
+}
+
+.shop-image {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+.sofa {
+    background-image: url("https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80");
+}
+
+.lamp {
+    background-image: url("https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80");
+}
+
+.decor {
+    background-image: url("https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=80");
+}
+.bedroom-product {
+    background-image: url("https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80");
+}
+.kitchen-product {
+    background-image: url("https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=800&q=80");
+}
+.shop-info {
+    padding: 25px;
+}
+
+.shop-info > span {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #80695d;
+}
+
+.shop-info h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #311b14;
+    margin: 10px 0;
+}
+
+.shop-info p {
+    color: #654d43;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.shop-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.shop-bottom strong {
+    font-size: 14px;
+    color: #311b14;
+}
+
+.shop-bottom a {
+    color: #311b14;
+    text-decoration: none;
+    font-size: 14px;
+    border-bottom: 1px solid #311b14;
+}
+
+@media (max-width: 800px) {
+    .shop-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* SHOP LINKS */
+
+.shop-links {
+    display: flex;
+    gap: 8px;
+}
+
+.shop-links a {
+    padding: 8px 12px;
+    border: 1px solid #311b14;
+    color: #311b14;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s ease;
+}
+
+.shop-links a:hover {
+    background: #311b14;
+    color: #f8f4ec;
+}
+/* CHATBOT */
+
+.chatbot-button {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 58px;
+    height: 58px;
+    background: #311b14;
+    color: #f8f4ec;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(49, 27, 20, 0.25);
+    z-index: 1000;
+}
+
+.chatbot-box {
+    position: fixed;
+    right: 25px;
+    bottom: 95px;
+    width: 360px;
+    height: 500px;
+    background: #f8f4ec;
+    border: 1px solid #d8cbbb;
+    box-shadow: 0 15px 40px rgba(49, 27, 20, 0.2);
+    display: none;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+.chatbot-header {
+    background: #311b14;
+    color: #f8f4ec;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chatbot-header strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.chatbot-header small {
+    display: block;
+    margin-top: 5px;
+    color: #d8cbbb;
+    font-size: 11px;
+}
+
+.chatbot-header button {
+    background: none;
+    border: none;
+    color: #f8f4ec;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.chatbot-messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.bot-message,
+.user-message {
+    max-width: 82%;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.bot-message {
+    background: #ede6d8;
+    color: #311b14;
+}
+.bot-message {
+    max-width: 100%;
+    width: 100%;
+}
+.user-message {
+    background: #311b14;
+    color: #f8f4ec;
+    margin-left: auto;
+}
+
+.chatbot-input {
+    display: flex;
+    padding: 12px;
+    border-top: 1px solid #d8cbbb;
+}
+
+.chatbot-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #d8cbbb;
+    background: #fffdf8;
+    outline: none;
+    font-size: 13px;
+}
+
+.chatbot-input button {
+    width: 48px;
+    margin-left: 8px;
+    border: none;
+    background: #311b14;
+    color: #f8f4ec;
+    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+    .chatbot-box {
+        right: 15px;
+        left: 15px;
+        width: auto;
+    }
+
+    .chatbot-button {
+        right: 15px;
+        bottom: 15px;
+    }
+}
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* SHOP FILTERS */
+
+.shop-filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+}
+
+.shop-filter {
+    padding: 10px 20px;
+    border: 1px solid #cdbfaf;
+    background: transparent;
+    color: #311b14;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.shop-filter:hover,
+.shop-filter.active {
+    background: #311b14;
+    color: #f8f4ec;
+}
+.contact {
+    padding: 100px 7%;
+    background: #ede6d8;
+}
+
+.contact-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.contact-box {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 50px;
+    padding: 45px;
+    background: #f8f4ec;
+    border: 1px solid #d8cbbb;
+}
+
+.contact-info h3 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #311b14;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #654d43;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cdbfaf;
+    background: #fffdf8;
+    color: #311b14;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #311b14;
+}
+
+.contact-form button {
+    width: fit-content;
+    padding: 14px 25px;
+    border: none;
+    background: #311b14;
+    color: #f8f4ec;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.contact-form button:hover {
+    background: #654d43;
+}
+
+@media (max-width: 700px) {
+    .contact-box {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+}
+.footer {
+    background: #311b14;
+    color: #f8f4ec;
+    padding: 50px 7% 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer-brand h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.footer-brand p {
+    color: #d8cbbb;
+    font-size: 13px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: #f8f4ec;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: #cdbfaf;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #654d43;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #d8cbbb;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+.about {
+    padding: 100px 7%;
+    background: #f8f4ec;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 90px;
+    align-items: center;
+}
+
+.about-content .section-title {
+    margin-bottom: 30px;
+}
+
+.about-content .section-text {
+    max-width: 650px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.about-highlight {
+    background: #ede6d8;
+    border: 1px solid #d8cbbb;
+    padding: 45px;
+}
+
+.about-highlight div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 28px 0;
+    border-bottom: 1px solid #d8cbbb;
+}
+
+.about-highlight div:last-child {
+    border-bottom: none;
+}
+
+.about-highlight strong {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #311b14;
+}
+
+.about-highlight span {
+    color: #654d43;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .about {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+/* ROOM IMAGE PREVIEW */
+
+.room-preview {
+    padding: 80px 8%;
+    background: #EDE6D8;
+    text-align: center;
+}
+
+.room-preview-header {
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.room-preview-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(49, 27, 20, 0.08);
+}
+
+.room-upload-box {
+    display: block;
+    padding: 35px 20px;
+    border: 2px dashed #B49A7C;
+    border-radius: 12px;
+    cursor: pointer;
+    color: #311B14;
+}
+
+.upload-icon {
+    display: block;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.room-upload-box h3 {
+    font-family: Georgia, serif;
+    margin-bottom: 10px;
+}
+
+.room-upload-box p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.upload-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #311B14;
+    color: white;
+    border-radius: 5px;
+}
+
+.room-image-preview {
+    margin-top: 25px;
+    color: #777;
+}
+
+.room-image-preview img {
+    max-width: 100%;
+    max-height: 400px;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .room-preview {
+        padding: 55px 5%;
+    }
+
+    .room-preview-card {
+        padding: 18px;
+    }
+}/* ROOM STYLE SUGGESTIONS */
+
+.room-styles {
+    padding: 80px 8%;
+    background: #EDE6D8;
+    text-align: center;
+}
+
+.room-styles-header {
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.room-style-selector {
+    max-width: 550px;
+    margin: auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(49, 27, 20, 0.08);
+}
+
+.room-style-selector label {
+    display: block;
+    margin-bottom: 12px;
+    color: #311B14;
+    font-weight: bold;
+}
+
+.room-style-selector select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #B49A7C;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.room-style-selector button {
+    padding: 13px 28px;
+    background: #311B14;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.room-style-selector button:hover {
+    background: #6B4938;
+}
+
+#roomStyleResults {
+    max-width: 900px;
+    margin: 35px auto 0;
+}
+
+@media (max-width: 600px) {
+    .room-styles {
+        padding: 55px 5%;
+    }
+
+    .room-style-selector {
+        padding: 20px;
+    }
+}
+/* ROOM STYLE RESULT CARDS */
+
+.room-style-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.room-style-item {
+    background: #fff;
+    padding: 25px 15px;
+    border-radius: 12px;
+    color: #311B14;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    box-shadow: 0 5px 18px rgba(49, 27, 20, 0.08);
+    border: 1px solid #E0D3C2;
+    transition: 0.3s ease;
+}
+
+.room-style-item:hover {
+    transform: translateY(-5px);
+    background: #F8F3EB;
+}
+
+#roomStyleResults h3 {
+    color: #311B14;
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .room-style-list {
+        grid-template-columns: 1fr;
+    }
+}
+/* ROOM STYLE IMAGES */
+
+.room-style-item {
+    padding: 12px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.room-style-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.room-style-item h4 {
+    color: #311B14;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    margin: 15px 5px 8px;
+}
+
+@media (max-width: 600px) {
+    .room-style-item img {
+        height: 190px;
+    }
+}
+   /* VIEW DESIGN BUTTON */
+
+.view-design-btn {
+    background: #311B14;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 8px 5px;
+    transition: 0.3s ease;
+}
+
+.view-design-btn:hover {
+    background: #8B634B;
+    transform: translateY(-2px);
+}
+
+/* DESIGN DETAILS */
+
+#designDetails {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    color: #311B14;
+    box-shadow: 0 5px 18px rgba(49, 27, 20, 0.08);
+}
+
+#designDetails h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 15px;
+}
+/* CUSTOMER REVIEWS */
+
+.reviews {
+    padding: 100px 7%;
+    background: #f8f4ec;
+}
+
+.reviews-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.review-form {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    background: #ede6d8;
+    border: 1px solid #d8cbbb;
+}
+
+#reviewForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#reviewForm input,
+#reviewForm select,
+#reviewForm textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cdbfaf;
+    background: #fffdf8;
+    color: #311b14;
+    font-size: 14px;
+    outline: none;
+}
+
+#reviewForm textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+#reviewForm label {
+    color: #311b14;
+    font-family: Georgia, serif;
+}
+
+#reviewForm button {
+    width: fit-content;
+    padding: 15px 28px;
+    background: #311b14;
+    color: #f8f4ec;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+#reviewForm button:hover {
+    background: #654d43;
+}
+
+@media (max-width: 600px) {
+    .reviews {
+        padding: 60px 5%;
+    }
+
+    .review-form {
+        padding: 22px;
+    }
+}
+
+/* CUSTOMER REVIEWS DISPLAY */
+
+.reviews-list {
+    max-width: 1000px;
+    margin: 60px auto 0;
+}
+
+.reviews-list h2 {
+    text-align: center;
+    color: #311b14;
+    margin-bottom: 30px;
+    font-family: Georgia, serif;
+}
+
+.review-card {
+    background: #ede6d8;
+    border: 1px solid #d8cbbb;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.review-card h3 {
+    color: #311b14;
+    margin-bottom: 10px;
+}
+
+.review-stars {
+    color: #9b7135;
+    margin-bottom: 12px;
+}
+
+.review-card p {
+    color: #55443c;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.review-card small {
+    color: #806e63;
+}
+
+.no-reviews {
+    text-align: center;
+    color: #806e63;
+    padding: 20px;
+}
+/* REVIEW SUMMARY */
+
+.review-summary {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 30px auto 45px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.review-summary h3 {
+    color: #311b14;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.review-summary p {
+    color: #806e63;
+}
+/* CONSULTATION SECTION */
+
+.consultation {
+    padding: 100px 7%;
+    background: #f8f4ec;
+}
+
+.consultation-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.consultation-form {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    background: #ede6d8;
+    border: 1px solid #d8cbbb;
+}
+
+#consultationForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#consultationForm input,
+#consultationForm select,
+#consultationForm textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cdbfaf;
+    background: #fffdf8;
+    color: #311b14;
+    font-size: 14px;
+    outline: none;
+}
+
+#consultationForm textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+#consultationForm label {
+    color: #311b14;
+    font-family: Georgia, serif;
+}
+
+#consultationForm button {
+    width: fit-content;
+    padding: 15px 28px;
+    background: #311b14;
+    color: #f8f4ec;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+#consultationForm button:hover {
+    background: #654d43;
+}
+
+@media (max-width: 600px) {
+    .consultation {
+        padding: 60px 5%;
+    }
+
+    .consultation-form {
+        padding: 22px;
+    }
+}
+/* NEWSLETTER SECTION */
+
+.newsletter {
+    padding: 80px 7%;
+    background: #ede6d8;
+    text-align: center;
+}
+
+.newsletter-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+#newsletterForm {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+#newsletterForm input {
+    width: 65%;
+    padding: 15px;
+    border: 1px solid #cdbfaf;
+    background: #fffdf8;
+    color: #311b14;
+    font-size: 14px;
+}
+
+#newsletterForm button {
+    padding: 15px 25px;
+    background: #311b14;
+    color: #f8f4ec;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#newsletterForm button:hover {
+    background: #654d43;
+}
+
+@media (max-width: 600px) {
+    #newsletterForm {
+        flex-direction: column;
+    }
+
+    #newsletterForm input {
+        width: 100%;
+    }
+}
+/* LOGIN & SIGNUP SECTION */
+
+.auth-section {
+    padding: 70px 7%;
+    background: #f8f4ec;
+    text-align: center;
+}
+
+.auth-form {
+    max-width: 450px;
+    margin: 30px auto 0;
+    padding: 35px;
+    background: #ede6d8;
+    border: 1px solid #d8cbbb;
+}
+
+.auth-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cdbfaf;
+    background: #fffdf8;
+    color: #311b14;
+    font-size: 14px;
+}
+
+.auth-form button {
+    padding: 15px;
+    background: #311b14;
+    color: #f8f4ec;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.auth-form button:hover {
+    background: #654d43;
+}
+       
+/* NAVBAR */
+nav {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px 5%;
+    background: #f8f4ec;
+    border-bottom: 1px solid #d8cbbb;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.logo span {
+    font-size: 11px;
+    display: block;
+    letter-spacing: 2px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #311b14;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+nav a:hover {
+    opacity: 0.6;
+}
+
+.nav-btn {
+    background: #311b14;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 3px;
+}
+
+
+        /* HERO */
+        .hero {
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 7%;
+            gap: 50px;
+        }
+
+        .hero-text {
+            width: 50%;
+        }
+
+        .small-title {
+            letter-spacing: 4px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: 68px;
+            line-height: 1.05;
+            font-weight: normal;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            font-style: italic;
+        }
+
+        .hero p {
+            max-width: 480px;
+            line-height: 1.8;
+            color: #654d43;
+            margin-bottom: 35px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 15px 28px;
+            text-decoration: none;
+            border: 1px solid #311b14;
+        }
+
+        .btn-primary {
+            background: #311b14;
+            color: white;
+        }
+
+        .btn-secondary {
+            color: #311b14;
+        }
+
+        /* HERO IMAGE PLACEHOLDER */
+        .hero-image {
+    width: 45%;
+    height: 480px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+        /* ABOUT */
+        .about {
+            background: #f8f4ec;
+            padding: 90px 7%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .section-text {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.8;
+            color: #654d43;
+        }
+
+        /* SERVICES */
+        .services {
+            padding: 90px 7%;
+        }
+
+        .services-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: #f8f4ec;
+            padding: 45px 30px;
+            text-align: center;
+            min-height: 250px;
+            border: 1px solid #d8cbbb;
+        }
+
+        .card-number {
+            font-family: Georgia, serif;
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .card h3 {
+            font-family: Georgia, serif;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #654d43;
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        /* CTA */
+        .cta {
+            background: #311b14;
+            color: #ede6d8;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .cta h2 {
+            font-family: Georgia, serif;
+            font-size: 45px;
+            font-weight: normal;
+            margin-bottom: 20px;
+        }
+
+        .cta p {
+            margin-bottom: 30px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: #ede6d8;
+            color: #311b14;
+            padding: 15px 30px;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #24130f;
+            color: #ede6d8;
+            padding: 40px 7%;
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+
+       /* MOBILE */
+@media (max-width: 800px) {
+
+    nav ul {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+/* MOBILE NAVIGATION MENU */
+
+.menu-toggle {
+    display: none;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+@media (max-width: 800px) {
+
+    nav {
+        width: 100%;
+        box-sizing: border-box;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 5%;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-toggle {
+        display: block;
+        cursor: pointer;
+        background: #311b14;
+        color: white;
+        padding: 10px 14px;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+        order: 3;
+        background: #f8f4ec;
+    }
+
+    #menu-toggle:checked ~ ul {
+        display: flex;
+    }
+
+    nav ul li {
+        width: 100%;
+        border-bottom: 1px solid #d8cbbb;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    .nav-account {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 12px;
+        order: 4;
+    }
+
+    .nav-account .nav-btn {
+        padding: 10px 14px;
+    }
+
+}
+
+
+/* MOBILE ACCOUNT ALIGNMENT */
+
+@media (max-width: 800px) {
+
+    .nav-account {
+        width: 100%;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    .nav-account span {
+        font-size: 13px;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    .nav-account button {
+        width: auto;
+        min-width: 100px;
+    }
+
+    .nav-account a {
+        text-align: center;
+    }
+
+    .nav-account .nav-btn {
+        display: inline-block;
+        margin-top: 5px;
+    }
+
+}
+
+/* MOBILE SHOP SECTION FIX */
+
+@media (max-width: 800px) {
+
+    #shop {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 50px 5%;
+        overflow: hidden;
+    }
+
+    #shop .shop-container {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    #shop .product-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+        width: 100%;
+    }
+
+    #shop .product-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    #shop .product-card img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+}
+
+/* INTERIOR STYLES SECTION */
+
+.styles {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 85px 7%;
+    background: #f8f4ec;
+    text-align: center;
+}
+
+.styles-header {
+    max-width: 750px;
+    margin: 0 auto 55px;
+}
+
+.styles-header .small-title {
+    color: #98745d;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.styles-header .section-title {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    line-height: 1.3;
+    color: #311b14;
+    margin: 0 0 22px;
+}
+
+.styles-header .section-text {
+    max-width: 580px;
+    margin: 0 auto;
+    color: #654d43;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.style-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.style-card {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    background: #fff;
+    text-align: left;
+    overflow: hidden;
+}
+
+.style-content {
+    padding: 25px;
+}
+
+.style-content h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #311b14;
+    margin: 0 0 12px;
+}
+
+.style-content p {
+    color: #654d43;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 18px;
+}
+
+.style-content a {
+    color: #98745d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* MOBILE INTERIOR STYLES */
+
+@media (max-width: 800px) {
+
+    .styles {
+        padding: 60px 5%;
+    }
+
+    .styles-header {
+        margin-bottom: 35px;
+    }
+
+    .styles-header .section-title {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    .styles-header .section-text {
+        font-size: 14px;
+        line-height: 1.8;
+        padding: 0 5px;
+    }
+
+    .style-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .style-content {
+        padding: 22px;
+    }
+
+}
+
+/* SHOP SECTION - MOBILE FIX */
+
+@media (max-width: 800px) {
+
+    .shop {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 60px 5%;
+        overflow: hidden;
+    }
+
+    .shop-header {
+        width: 100%;
+        text-align: center;
+        margin: 30px auto 35px;
+    }
+
+    .shop-header .section-title {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    .shop-header .section-text {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .shop-filters {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .shop-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .shop-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        overflow: hidden;
+    }
+
+    .shop-image {
+        width: 100%;
+        height: 220px;
+        box-sizing: border-box;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .shop-info {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .shop-bottom {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .shop-links {
+        display: flex;
+        gap: 12px;
+    }
+
+    .wishlist-btn {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+/* GLOBAL MOBILE ALIGNMENT FIX */
+
+@media (max-width: 800px) {
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    section {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+}
+/* CUSTOM PRODUCT SECTION */
+
+.custom-product {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 70px 7%;
+    background: #f8f4ec;
+    text-align: center;
+}
+
+.custom-product-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.custom-product-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 1px solid #d8cbbb;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.custom-product-form button {
+    padding: 14px;
+    background: #311b14;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.custom-product-form button:hover {
+    background: #654d43;
+}
+
+#product-preview {
+    margin-top: 15px;
+    text-align: left;
+}
+
+@media (max-width: 800px) {
+    .custom-product {
+        padding: 55px 5%;
+    }
+
+    .custom-product-form {
+        width: 100%;
+    }
+}
+/* CUSTOM PRODUCT SECTION */
+
+.custom-product {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 70px 7%;
+    background: #f8f4ec;
+    text-align: center;
+}
+
+.custom-product-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.custom-product-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    border: 1px solid #d8cbbb;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.custom-product-form button {
+    padding: 14px;
+    background: #311b14;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.custom-product-form button:hover {
+    background: #654d43;
+}
+
+#product-preview {
+    margin-top: 15px;
+    text-align: left;
+}
+
+@media (max-width: 800px) {
+    .custom-product {
+        padding: 55px 5%;
+    }
+
+    .custom-product-form {
+        width: 100%;
+    }
+}
+
+   </style>
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+<nav>
+
+    <div class="logo">
+        Nestora
+        <span>DESIGN YOUR DREAM SPACE</span>
+    </div>
+
+    <!-- MOBILE MENU BUTTON -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="nav-toggle">☰ Menu</label>
+
+    <!-- NAVIGATION LINKS -->
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#room-styles">Explore</a></li>
+        <li><a href="#styles">Design Ideas</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="/studio/">Design Studio</a></li>
+        <li><a href="#consultation">Consultation</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+        <li><a href="#about">About</a></li>
+    </ul>
+
+    <!-- ACCOUNT DETAILS -->
+    <div class="nav-account">
+
+        {% if user.is_authenticated %}
+            <span>Welcome, {{ user.username }}</span>
+            <button onclick="logoutUser()">Logout</button>
+            <a href="/wishlist/">❤️ My Wishlist</a>
+            <a href="/dashboard/">Dashboard</a>
+        {% else %}
+            <a href="#login">Login</a>
+            <a href="#signup">Sign Up</a>
+        {% endif %}
+
+        <a href="#contact" class="nav-btn">Get Started</a>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+    <div class="hero-text">
+
+        <h1>
+            Design your
+            <span>dream space.</span>
+        </h1>
+
+        <p>
+            Discover beautiful interior ideas, furniture and
+            décor inspiration to create a space that truly feels
+            like you.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#styles" class="btn btn-primary">
+                Explore Designs
+            </a>
+
+            <a href="#styles" class="btn btn-secondary">
+                Get Inspiration
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img
+            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
+            alt="Beautiful interior design"
+        >
+    </div>
+
+</section>
+
+<!-- INTERIOR STYLES -->
+<section class="styles" id="styles">
+
+    <div class="styles-header">
+        <div class="small-title">EXPLORE YOUR STYLE</div>
+
+        <h2 class="section-title">
+            Find the style that feels like home.
+        </h2>
+
+        <p class="section-text">
+            Explore different interior styles and discover the
+            look that matches your personality and space.
+        </p>
+    </div>
+
+    <div class="style-grid">
+
+        <div class="style-card">
+            <div class="style-image modern"></div>
+            <div class="style-content">
+                <h3>Modern</h3>
+                <p>Clean lines, simple forms and elegant details.</p>
+           <a href="#room-styles">Explore →</a>
+            </div>
+        </div>
+
+        <div class="style-card">
+            <div class="style-image minimal"></div>
+            <div class="style-content">
+                <h3>Minimal</h3>
+                <p>Calm spaces with simplicity and functionality.</p>
+               <a href="#room-styles">Explore →</a>
+            </div>
+        </div>
+
+        <div class="style-card">
+           <div class="style-image indian"></div>
+            <div class="style-content">
+                <h3>Indian Heritage</h3>
+                <p>Warm colours, traditional elements and culture.</p>
+              <a href="#room-styles">Explore →</a>
+            </div>
+        </div>
+
+        <div class="style-card">
+            <div class="style-image luxury"></div>
+            <div class="style-content">
+                <h3>Luxury</h3>
+                <p>Rich textures, sophisticated details and elegance.</p>
+               <a href="#room-styles">Explore →</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- FURNITURE & DECOR -->
+
+<section class="furniture">
+
+    <div class="furniture-header">
+        <div class="small-title">FURNITURE & DÉCOR</div>
+
+        <h2 class="section-title">
+            Pieces that make your space feel complete.
+        </h2>
+
+        <p class="section-text">
+            Explore furniture and décor ideas to add comfort,
+            personality and character to your home.
+        </p>
+    </div>
+
+    <div class="furniture-grid">
+
+        <div class="furniture-card">
+            <div class="furniture-icon">🛋️</div>
+            <h3>Sofas & Seating</h3>
+            <p>Comfortable seating ideas for stylish living spaces.</p>
+            <a href="#">Explore Collection →</a>
+        </div>
+
+        <div class="furniture-card">
+            <div class="furniture-icon">🪑</div>
+            <h3>Tables & Chairs</h3>
+            <p>Elegant tables and chairs for everyday living.</p>
+            <a href="#">Explore Collection →</a>
+        </div>
+
+        <div class="furniture-card">
+            <div class="furniture-icon">🛏️</div>
+            <h3>Bedroom Furniture</h3>
+            <p>Beds, side tables and storage for peaceful bedrooms.</p>
+            <a href="#">Explore Collection →</a>
+        </div>
+
+        <div class="furniture-card">
+            <div class="furniture-icon">🪴</div>
+            <h3>Home Décor</h3>
+            <p>Plants, artwork, mirrors and accents for your space.</p>
+            <a href="#">Explore Collection →</a>
+        </div>
+
+    </div>
+
+</section>
+<!-- GALLERY -->
+
+<section class="gallery">
+
+    <div class="gallery-header">
+        <div class="small-title">OUR INSPIRATION</div>
+
+        <h2 class="section-title">
+            Spaces designed to inspire.
+        </h2>
+
+        <p class="section-text">
+            Explore a collection of beautiful interior ideas
+            for your dream home.
+        </p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item large">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80"
+                 alt="Living room interior">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80"
+                 alt="Bedroom interior">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1556912167-f556f1f39fdf?auto=format&fit=crop&w=700&q=80"
+                 alt="Kitchen interior">
+        </div>
+
+        <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=700&q=80"
+                 alt="Interior design">
+        </div>
+
+        <div class="gallery-item large">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"
+                 alt="Luxury interior">
+        </div>
+
+    </div>
+
+</section>
+<!-- SMART DESIGN -->
+
+<section class="smart-design">
+
+    <div class="smart-content">
+
+        <div class="small-title">SMART INTERIOR PLANNING</div>
+
+        <h2 class="section-title">
+            Design beautifully within your budget.
+        </h2>
+
+        <p class="section-text">
+            Tell Nestora about your space, style and budget.
+            Get personalised ideas for furniture, décor and
+            room styling.
+        </p>
+
+        <div class="smart-features">
+
+            <div>
+                <span>01</span>
+                <h3>Choose your room</h3>
+                <p>Living room, bedroom, kitchen and more.</p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <h3>Set your budget</h3>
+                <p>Plan your interior according to your budget.</p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <h3>Get suggestions</h3>
+                <p>Discover furniture and décor ideas for your space.</p>
+            </div>
+
+        </div>
+
+        <a href="#suggestion" class="smart-button">
+    Get Smart Suggestions →
+</a>
+
+    </div>
+
+    <div class="smart-box">
+
+        <div class="smart-box-title">
+            NESTORA
+        </div>
+
+        <div class="budget-display">
+            <span>YOUR BUDGET</span>
+            <strong>₹50,000</strong>
+        </div>
+
+        <div class="budget-line"></div>
+
+        <div class="budget-item">
+            <span>Sofa</span>
+            <span>₹20,000</span>
+        </div>
+
+        <div class="budget-item">
+            <span>Lighting</span>
+            <span>₹8,000</span>
+        </div>
+
+        <div class="budget-item">
+            <span>Décor</span>
+            <span>₹7,000</span>
+        </div>
+
+        <div class="budget-item">
+            <span>Others</span>
+            <span>₹15,000</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ROOM IMAGE PREVIEW -->
+<section class="room-preview" id="room-preview">
+
+    <div class="room-preview-header">
+        <div class="small-title">YOUR SPACE, YOUR STYLE</div>
+
+        <h2 class="section-title">
+            Preview Your Dream Space
+        </h2>
+
+        <p class="section-text">
+            Upload a photo of your room and explore interior
+            styling ideas for your space.
+        </p>
+    </div>
+
+    <div class="room-preview-card">
+
+        <label for="roomImage" class="room-upload-box">
+            <span class="upload-icon">📷</span>
+            <h3>Upload Your Room Photo</h3>
+            <p>Choose an image from your device</p>
+            <span class="upload-button">Choose Image</span>
+        </label>
+
+        <input type="file" id="roomImage" accept="image/*" hidden>
+
+        <!-- NEW: direct camera capture + link to the full Design Studio -->
+        <input type="file" id="roomImageCamera" accept="image/*" capture="environment" hidden>
+        <div class="room-upload-actions" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px">
+            <button type="button" class="upload-button" id="takeRoomPhotoBtn" style="border:none;cursor:pointer">📷 Take Photo</button>
+            <a href="/studio/" class="upload-button" style="text-decoration:none">✨ Design this room in the Studio</a>
+        </div>
+        <p style="text-align:center;font-size:13px;margin-top:8px;color:#654d43">
+            This box only previews your photo. To create a design preview from it, open the Design Studio.
+        </p>
+
+        <div id="roomImagePreview" class="room-image-preview">
+            <p>Your room image preview will appear here.</p>
+        </div>
+
+    </div>
+
+</section>
+<!-- ROOM STYLE SUGGESTIONS -->
+
+<section class="room-styles" id="room-styles">
+
+    <div class="room-styles-header">
+        <div class="small-title">FIND YOUR INTERIOR STYLE</div>
+
+        <h2 class="section-title">Explore Room Styles</h2>
+
+        <p class="section-text">
+            Choose your room and discover beautiful interior design ideas.
+        </p>
+    </div>
+
+    <div class="room-style-selector">
+
+        <label for="roomStyleSelect">Select Your Room</label>
+
+        <select id="roomStyleSelect">
+            <option value="">Choose a Room</option>
+            <option value="bedroom">Bedroom</option>
+            <option value="living">Living Room</option>
+            <option value="kitchen">Kitchen</option>
+            <option value="bathroom">Bathroom</option>
+        </select>
+
+        <button id="showRoomStyles">Explore Styles</button>
+
+    </div>
+    <div id="roomStyleResults"></div>
+<div id="designDetails"></div>
+</section>
+
+<!-- SMART SUGGESTION FORM -->
+
+<section class="suggestion-form" id="suggestion">
+    <div class="suggestion-header">
+
+        <div class="small-title">GET PERSONALISED IDEAS</div>
+
+        <h2 class="section-title">
+            Tell us about your dream space.
+        </h2>
+
+        <p class="section-text">
+            Enter a few details and Nestora can help you plan
+            your interior ideas.
+        </p>
+
+    </div>
+
+    <div class="suggestion-card">
+
+        <div class="form-group">
+            <label>Choose your room</label>
+
+            <select>
+                <option>Select a room</option>
+                <option>Living Room</option>
+                <option>Bedroom</option>
+                <option>Kitchen</option>
+                <option>Bathroom</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Choose your style</label>
+
+            <select>
+                <option>Select a style</option>
+                <option>Modern</option>
+                <option>Minimal</option>
+                <option>Indian Heritage</option>
+                <option>Luxury</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Your budget</label>
+
+            <select>
+                <option>Select your budget</option>
+                <option>Below ₹25,000</option>
+                <option>₹25,000 – ₹50,000</option>
+                <option>₹50,000 – ₹1,00,000</option>
+                <option>Above ₹1,00,000</option>
+            </select>
+        </div>
+
+      <button class="suggestion-button" id="suggestButton">
+    Get My Suggestions →
+</button>
+<div id="suggestionResult" class="suggestion-result"></div>
+
+    </div>
+
+</section>
+<!-- SHOP -->
+
+<section class="shop" id="shop">
+
+    <div class="shop-filters">
+        <button class="shop-filter active" data-category="all">All</button>
+        <button class="shop-filter" data-category="living">Living Room</button>
+        <button class="shop-filter" data-category="bedroom">Bedroom</button>
+        <button class="shop-filter" data-category="kitchen">Kitchen</button>
+        <button class="shop-filter" data-category="decor">Décor</button>
+    </div>
+
+    <div class="shop-header">
+        <div class="small-title">SHOP YOUR SPACE</div>
+        <h2 class="section-title">Find pieces you'll love.</h2>
+        <p class="section-text">
+            Discover furniture and décor pieces to bring
+            your interior vision to life.
+        </p>
+    </div>
+
+    <div class="shop-grid">
+
+        <!-- Sofa -->
+        <div class="shop-card" data-category="living">
+            <div class="shop-image sofa"></div>
+
+            <div class="shop-info">
+                <span>FURNITURE</span>
+                <h3>Living Room Sofa</h3>
+                <p>Comfortable seating for modern spaces.</p>
+
+                <div class="shop-bottom">
+                    <strong>From ₹15,000</strong>
+
+                    <div class="shop-links">
+                       <a href="https://www.ikea.com/in/en/search/?q=sofa" target="_blank">IKEA</a>
+                        <a href="https://www.amazon.in/s?k=sofa+for+living+room" target="_blank">Amazon</a>
+                    </div>
+                </div>
+
+                <button class="wishlist-btn"
+                    onclick="addToWishlist('Living Room Sofa', '', 'https://www.amazon.in/s?k=sofa+for+living+room')">
+                    ❤️ Add to Wishlist
+                </button>
+            </div>
+        </div>
+
+        <!-- Floor Lamp -->
+        <div class="shop-card" data-category="living">
+            <div class="shop-image lamp"></div>
+
+            <div class="shop-info">
+                <span>LIGHTING</span>
+                <h3>Elegant Floor Lamp</h3>
+                <p>Warm lighting for a cosy atmosphere.</p>
+
+                <div class="shop-bottom">
+                    <strong>From ₹2,500</strong>
+
+                    <div class="shop-links">
+                        <a href="https://www.ikea.com/in/en/search/?q=floor%20lamp" target="_blank">IKEA</a>
+                        <a href="https://www.amazon.in/s?k=floor+lamp" target="_blank">Amazon</a>
+                    </div>
+                </div>
+
+                <button class="wishlist-btn"
+                    onclick="addToWishlist('Elegant Floor Lamp', '', 'https://www.amazon.in/s?k=floor+lamp')">
+                    ❤️ Add to Wishlist
+                </button>
+            </div>
+        </div>
+
+        <!-- Wall Art -->
+        <div class="shop-card" data-category="decor">
+            <div class="shop-image decor"></div>
+
+            <div class="shop-info">
+                <span>DÉCOR</span>
+                <h3>Wall Art & Frames</h3>
+                <p>Simple artwork to personalise your walls.</p>
+
+                <div class="shop-bottom">
+                    <strong>From ₹800</strong>
+
+                    <div class="shop-links">
+                        <a href="https://www.ikea.com/in/en/search/?q=wall%20art" target="_blank">IKEA</a>
+                        <a href="https://www.amazon.in/s?k=wall+art+frames" target="_blank">Amazon</a>
+                    </div>
+                </div>
+
+                <button class="wishlist-btn"
+                    onclick="addToWishlist('Wall Art & Frames', '', 'https://www.amazon.in/s?k=wall+art+frames')">
+                    ❤️ Add to Wishlist
+                </button>
+            </div>
+        </div>
+
+        <!-- Bedside Table -->
+        <div class="shop-card" data-category="bedroom">
+            <div class="shop-image bedroom-product"></div>
+
+            <div class="shop-info">
+                <span>BEDROOM</span>
+                <h3>Elegant Bedside Table</h3>
+                <p>A simple bedside table for a calm and organised bedroom.</p>
+
+                <div class="shop-bottom">
+                    <strong>From ₹3,500</strong>
+
+                    <div class="shop-links">
+                        <a href="https://www.ikea.com/in/en/search/?q=bedside%20table" target="_blank">IKEA</a>
+                        <a href="https://www.amazon.in/s?k=bedside+table" target="_blank">Amazon</a>
+                    </div>
+                </div>
+
+                <button class="wishlist-btn"
+                    onclick="addToWishlist('Elegant Bedside Table', '', 'https://www.amazon.in/s?k=bedside+table')">
+                    ❤️ Add to Wishlist
+                </button>
+            </div>
+        </div>
+
+        <!-- Kitchen Storage -->
+        <div class="shop-card" data-category="kitchen">
+            <div class="shop-image kitchen-product"></div>
+
+            <div class="shop-info">
+                <span>KITCHEN</span>
+                <h3>Modern Kitchen Storage</h3>
+                <p>Practical storage ideas for a clean and organised kitchen.</p>
+
+                <div class="shop-bottom">
+                    <strong>From ₹5,000</strong>
+
+                    <div class="shop-links">
+                        <a href="https://www.ikea.com/in/en/search/?q=kitchen%20storage" target="_blank">IKEA</a>
+                        <a href="https://www.amazon.in/s?k=kitchen+storage" target="_blank">Amazon</a>
+                    </div>
+                </div>
+
+                <button class="wishlist-btn"
+                    onclick="addToWishlist('Modern Kitchen Storage', '', 'https://www.amazon.in/s?k=kitchen+storage')">
+                    ❤️ Add to Wishlist
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- ADD YOUR OWN PRODUCT -->
+
+<section class="custom-product">
+
+    <div class="shop-header">
+        <div class="small-title">YOUR FAVOURITE FINDS</div>
+
+        <h2 class="section-title">Add Your Own Product</h2>
+
+        <p class="section-text">
+            Found something you love on Amazon or IKEA?
+            Paste the product link and add it to your wishlist.
+        </p>
+    </div>
+
+    <div class="custom-product-form">
+
+        <input
+            type="url"
+            id="product-url"
+            placeholder="Paste Amazon or IKEA product link here"
+            required
+        >
+
+        <button type="button" onclick="fetchProductDetails()">
+            Fetch Product Details
+        </button>
+
+        <div id="product-preview"></div>
+        <div id="manual-product-details">
+
+    <input
+        type="text"
+        id="manual-product-name"
+        placeholder="Enter Product Name"
+    >
+
+    <input
+        type="url"
+        id="manual-product-image"
+        placeholder="Paste Product Image URL (optional)"
+    >
+
+    <button type="button" onclick="addManualProduct()">
+        ❤️ Add to Wishlist
+    </button>
+
+</div>
+
+    </div>
+
+</section>
+<script>
+async function fetchProductDetails() {
+
+    const productUrl = document.getElementById("product-url").value.trim();
+    const preview = document.getElementById("product-preview");
+
+    if (!productUrl) {
+        alert("Please paste a product link first!");
+        return;
+    }
+
+    preview.textContent = "Fetching product details...";
+
+    const formData = new FormData();
+    formData.append("product_url", productUrl);
+
+    try {
+        const response = await fetch("/wishlist/product-details/", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        if (!data.success) {
+            preview.textContent = data.message;
+            return;
+        }
+
+        preview.innerHTML = "";
+
+        const title = document.createElement("h3");
+        title.textContent = data.product_name;
+        preview.appendChild(title);
+
+        if (data.product_image) {
+            const image = document.createElement("img");
+            image.src = data.product_image;
+            image.alt = "Product Image";
+            image.style.width = "180px";
+            preview.appendChild(image);
+        }
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = "❤️ Add to Wishlist";
+
+        button.onclick = function () {
+            saveCustomProduct(
+                data.product_name,
+                data.product_image,
+                data.product_link
+            );
+        };
+
+        preview.appendChild(button);
+
+        } catch (error) {
+        console.error("Product Fetch Error:", error);
+        preview.textContent = "Error: " + error.message;
+    }
+}
+
+
+async function saveCustomProduct(name, image, link) {
+
+    const formData = new FormData();
+
+    formData.append("product_name", name);
+    formData.append("product_image", image || "");
+    formData.append("product_link", link);
+
+    const csrfToken = document.querySelector('[name=csrfmiddlewaretoken]');
+
+    if (!csrfToken) {
+        alert("CSRF token not found!");
+        return;
+    }
+
+    try {
+        const response = await fetch("/wishlist/add/", {
+            method: "POST",
+            body: formData,
+            headers: {
+                "X-CSRFToken": csrfToken.value
+            }
+        });
+
+        const data = await response.json();
+        alert(data.message);
+
+    } catch (error) {
+        alert("Unable to add product. Please try again.");
+    }
+}
+
+async function addManualProduct() {
+
+    const name = document.getElementById("manual-product-name").value.trim();
+    const image = document.getElementById("manual-product-image").value.trim();
+    const link = document.getElementById("product-url").value.trim();
+
+    if (!name || !link) {
+        alert("Please enter Product Name and Product Link!");
+        return;
+    }
+
+    await saveCustomProduct(name, image, link);
+}
+</script>
+
+    <!-- SERVICES -->
+  
+<!-- ROOM CATEGORIES -->
+
+<section class="rooms" id="rooms">
+
+    <div class="rooms-header">
+        <div class="small-title">EXPLORE BY ROOM</div>
+
+        <h2 class="section-title">
+            Find inspiration for every room.
+        </h2>
+
+        <p class="section-text">
+            Discover beautiful ideas designed for every corner
+            of your home.
+        </p>
+    </div>
+
+    <div class="room-grid">
+
+        <!-- LIVING ROOM -->
+        <div class="room-card">
+            <div class="room-image living">
+                Living Room
+            </div>
+
+            <div class="room-content">
+                <h3>Living Room</h3>
+                <p>Comfortable spaces for conversations and memories.</p>
+
+                <a href="#room-styles" onclick="selectRoom('living')">
+                    Explore →
+                </a>
+            </div>
+        </div>
+
+        <!-- BEDROOM -->
+        <div class="room-card">
+            <div class="room-image bedroom">
+                Bedroom
+            </div>
+
+            <div class="room-content">
+                <h3>Bedroom</h3>
+                <p>Peaceful interiors made for comfort and relaxation.</p>
+
+               <a href="#room-styles" onclick="selectRoom('bedroom')">
+                    Explore →
+                </a>
+            </div>
+        </div>
+
+        <!-- KITCHEN -->
+        <div class="room-card">
+            <div class="room-image kitchen">
+                Kitchen
+            </div>
+
+            <div class="room-content">
+                <h3>Kitchen</h3>
+                <p>Beautiful and functional spaces for everyday living.</p>
+
+              <a href="#room-styles" onclick="selectRoom('kitchen')">
+                    Explore →
+                </a>
+            </div>
+        </div>
+
+        <!-- BATHROOM -->
+        <div class="room-card">
+            <div class="room-image bathroom">
+                Bathroom
+            </div>
+
+            <div class="room-content">
+                <h3>Bathroom</h3>
+                <p>Clean, elegant and relaxing bathroom interiors.</p>
+
+                <a href="#room-styles" onclick="selectRoom('bathroom')">
+                    Explore →
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="about" id="about">
+
+    <div class="about-content">
+
+        <div class="small-title">ABOUT NESTORA</div>
+
+        <h2 class="section-title">
+            Creating spaces that feel truly yours.
+        </h2>
+
+        <p class="section-text">
+            Nestora is an interior design platform created to help
+            people discover beautiful ideas and plan their dream spaces.
+        </p>
+
+        <p class="section-text">
+            From choosing an interior style to finding furniture,
+            décor and budget-friendly ideas, Nestora brings
+            everything together in one place.
+        </p>
+
+    </div>
+
+    <div class="about-highlight">
+
+        <div>
+            <strong>01</strong>
+            <span>Discover</span>
+        </div>
+
+        <div>
+            <strong>02</strong>
+            <span>Plan</span>
+        </div>
+
+        <div>
+            <strong>03</strong>
+            <span>Design</span>
+        </div>
+
+    </div>
+
+</section>
+    <section class="services">
+
+        <div class="services-header">
+
+            <div class="small-title">
+                DISCOVER NESTORA
+            </div>
+
+            <h2 class="section-title">
+                Create. Style. Inspire.
+            </h2>
+
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="card-number">01</div>
+
+                <h3>Interior Ideas</h3>
+
+                <p>
+                    Explore room ideas, colour palettes,
+                    furniture arrangements and décor inspiration.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-number">02</div>
+
+                <h3>Smart Suggestions</h3>
+
+                <p>
+                    Tell us your room, requirements and budget
+                    to discover suitable furniture and décor.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-number">03</div>
+
+                <h3>Shop & Decorate</h3>
+
+                <p>
+                    Find furniture, frames and décor items
+                    with convenient shopping links.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+    <section class="cta">
+
+        <h2>
+            Your dream space starts here.
+        </h2>
+
+        <p>
+            Explore ideas and create an interior that feels like home.
+        </p>
+
+        <a href="#">
+            Start Exploring
+        </a>
+
+    </section>
+
+
+<script>
+document.getElementById("suggestButton").addEventListener("click", function () {
+
+    const selects = document.querySelectorAll(".suggestion-card select");
+
+    const room = selects[0].value;
+    const style = selects[1].value;
+    const budget = selects[2].value;
+
+    const result = document.getElementById("suggestionResult");
+
+    if (
+        room === "Select a room" ||
+        style === "Select a style" ||
+        budget === "Select your budget"
+    ) {
+        result.innerHTML = `
+            <div class="result-box">
+                <h3>Please complete your selections.</h3>
+                <p>Select a room, interior style and budget to get your Nestora suggestions.</p>
+            </div>
+        `;
+        return;
+    }
+
+    let furniture = "";
+    let decor = "";
+    let tip = "";
+
+    if (room === "Living Room") {
+        furniture = "Comfortable sofa, coffee table and stylish TV unit";
+        decor = "Floor lamp, cushions, artwork and indoor plants";
+        tip = "Keep the seating area open and comfortable for conversations.";
+    }
+
+    else if (room === "Bedroom") {
+        furniture = "Bed, bedside tables and practical wardrobe";
+        decor = "Soft lighting, curtains, cushions and minimal artwork";
+        tip = "Use calm colours and keep unnecessary furniture to a minimum.";
+    }
+
+    else if (room === "Kitchen") {
+        furniture = "Storage cabinets, kitchen island and dining furniture";
+        decor = "Pendant lights, plants and simple decorative accents";
+        tip = "Focus on storage and keep frequently used items accessible.";
+    }
+
+    else if (room === "Bathroom") {
+        furniture = "Vanity unit, storage cabinet and practical shelving";
+        decor = "Mirror, plants and elegant lighting";
+        tip = "Choose moisture-resistant materials and keep the space uncluttered.";
+    }
+
+    if (style === "Modern") {
+        decor += " with clean lines and contemporary finishes.";
+    }
+
+    else if (style === "Minimal") {
+        decor += " with simple forms and a clutter-free look.";
+    }
+
+    else if (style === "Indian Heritage") {
+        decor += " with traditional patterns, warm textures and handcrafted accents.";
+    }
+
+    else if (style === "Luxury") {
+        decor += " with rich textures, statement lighting and sophisticated accents.";
+    }
+
+    result.innerHTML = `
+        <div class="result-box">
+
+            <h3>Your Nestora Suggestions</h3>
+
+            <p><strong>Room:</strong> ${room}</p>
+            <p><strong>Style:</strong> ${style}</p>
+            <p><strong>Budget:</strong> ${budget}</p>
+
+            <div class="suggestion-items">
+
+                <div>
+                    <span>🛋️</span>
+                    <strong>Furniture</strong>
+                    <p>${furniture}</p>
+                </div>
+
+                <div>
+                    <span>🪴</span>
+                    <strong>Décor</strong>
+                    <p>${decor}</p>
+                </div>
+
+                <div>
+                    <span>💡</span>
+                    <strong>Nestora Tip</strong>
+                    <p>${tip}</p>
+                </div>
+
+            </div>
+
+        </div>
+    `;
+});
+const shopFilters = document.querySelectorAll(".shop-filter");
+const shopCards = document.querySelectorAll(".shop-card");
+
+shopFilters.forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+        const category = button.getAttribute("data-category");
+
+        // Active button change
+        shopFilters.forEach(function (filter) {
+            filter.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        // Filter products
+        shopCards.forEach(function (card) {
+
+            const cardCategory = card.getAttribute("data-category");
+
+            if (category === "all" || category === cardCategory) {
+                card.style.display = "block";
+            } else {
+                card.style.display = "none";
+            }
+
+        });
+
+    });
+
+});
+</script>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="reviews" id="reviews">
+
+    <div class="reviews-header">
+        <div class="small-title">CUSTOMER FEEDBACK</div>
+
+        <h2 class="section-title">
+            What People Say About Nestora
+        </h2>
+
+        <p class="section-text">
+            Share your experience and help others discover Nestora.
+        </p>
+    </div>
+    <!-- DISPLAY CUSTOMER REVIEWS -->
+
+<div class="reviews-list">
+
+    <h2>Customer Reviews</h2>
+
+    {% for item in reviews %}
+
+    <div class="review-card">
+
+        <h3>{{ item.name }}</h3>
+
+        <div class="review-stars">
+            ⭐ {{ item.rating }} / 5
+        </div>
+
+        <p>{{ item.review }}</p>
+
+        <small>{{ item.created_at|date:"d M Y" }}</small>
+
+    </div>
+
+    {% empty %}
+
+    <p class="no-reviews">
+        No reviews yet. Be the first to share your experience!
+    </p>
+
+    {% endfor %}
+
+</div>
+<div class="review-summary">
+
+    <div class="rating-average">
+        <h3>⭐ {{ average_rating }} / 5</h3>
+        <p>Average Rating</p>
+    </div>
+
+    <div class="rating-total">
+        <h3>{{ total_reviews }}</h3>
+        <p>Customer Reviews</p>
+    </div>
+
+</div>
+    <div class="review-form">
+
+        <form id="reviewForm">
+
+            {% csrf_token %}
+
+            <input type="text" name="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" name="email"
+                   placeholder="Your Email" required>
+
+            <label for="rating">Your Rating</label>
+
+            <select name="rating" id="rating" required>
+                <option value="">Select Rating</option>
+                <option value="5">5 - Excellent</option>
+                <option value="4">4 - Very Good</option>
+                <option value="3">3 - Good</option>
+                <option value="2">2 - Fair</option>
+                <option value="1">1 - Poor</option>
+            </select>
+
+            <textarea name="review"
+                      placeholder="Write your review..."
+                      required></textarea>
+
+            <button type="submit">
+                Submit Review →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- BOOK A DESIGN CONSULTATION -->
+
+<section class="consultation" id="consultation">
+
+    <div class="consultation-header">
+        <div class="small-title">LET'S DESIGN TOGETHER</div>
+
+        <h2 class="section-title">
+            Book a Free Design Consultation
+        </h2>
+
+        <p class="section-text">
+            Tell us about your dream space and let's make it beautiful.
+        </p>
+    </div>
+
+    <div class="consultation-form">
+
+        <form id="consultationForm">
+
+            {% csrf_token %}
+
+            <input type="text" name="name"
+                   placeholder="Your Name" required>
+
+            <input type="email" name="email"
+                   placeholder="Your Email" required>
+
+            <input type="tel" name="phone"
+                   placeholder="Phone Number" required>
+
+            <label>Select Room</label>
+
+            <select name="room_type" required>
+                <option value="">Choose Room</option>
+                <option value="Living Room">Living Room</option>
+                <option value="Bedroom">Bedroom</option>
+                <option value="Kitchen">Kitchen</option>
+                <option value="Bathroom">Bathroom</option>
+                <option value="Full Home">Full Home</option>
+            </select>
+
+            <label>Your Budget</label>
+
+            <select name="budget" required>
+                <option value="">Select Budget</option>
+                <option value="Below ₹50,000">Below ₹50,000</option>
+                <option value="₹50,000 - ₹1 Lakh">₹50,000 - ₹1 Lakh</option>
+                <option value="₹1 Lakh - ₹3 Lakhs">₹1 Lakh - ₹3 Lakhs</option>
+                <option value="Above ₹3 Lakhs">Above ₹3 Lakhs</option>
+            </select>
+
+            <label>Preferred Date</label>
+
+            <input type="date" name="preferred_date" required>
+
+            <label>Preferred Time</label>
+
+            <select name="preferred_time">
+                <option value="">Any time</option>
+                <option value="Morning">Morning (9 AM - 12 PM)</option>
+                <option value="Afternoon">Afternoon (12 PM - 4 PM)</option>
+                <option value="Evening">Evening (4 PM - 8 PM)</option>
+            </select>
+
+            <textarea name="message"
+                      placeholder="Tell us more about your requirements..."></textarea>
+
+            <button type="submit">
+                Book Consultation →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- SIGNUP SECTION -->
+
+<section class="auth-section" id="signup">
+
+    <h2 class="section-title">Create Your Nestora Account</h2>
+    <p class="section-text">Join Nestora and save your favourite designs.</p>
+
+    <div class="auth-form">
+        <form id="signupForm">
+            {% csrf_token %}
+
+            <input type="text" name="username"
+                   placeholder="Username" required>
+
+            <input type="email" name="email"
+                   placeholder="Email Address" required>
+
+            <input type="password" name="password"
+                   placeholder="Create Password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </div>
+
+</section>
+
+
+<!-- LOGIN SECTION -->
+
+<section class="auth-section" id="login">
+
+    <h2 class="section-title">Welcome Back!</h2>
+    <p class="section-text">Login to your Nestora account.</p>
+
+    <div class="auth-form">
+        <form id="loginForm">
+            {% csrf_token %}
+
+            <input type="text" name="username"
+                   placeholder="Username" required>
+
+            <input type="password" name="password"
+                   placeholder="Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</section>
+
+<!-- NEWSLETTER SECTION -->
+
+<section class="newsletter" id="newsletter">
+
+    <div class="newsletter-content">
+        <div class="small-title">STAY INSPIRED</div>
+
+        <h2 class="section-title">
+            Get Inspired with Nestora
+        </h2>
+
+        <p class="section-text">
+            Subscribe to receive beautiful design ideas,
+            home inspiration and latest updates.
+        </p>
+
+        <form id="newsletterForm">
+            {% csrf_token %}
+
+            <input type="email"
+                   name="email"
+                   placeholder="Enter your email address"
+                   required>
+
+            <button type="submit">
+                Subscribe →
+            </button>
+        </form>
+    </div>
+
+</section>
+
+<!-- CHATBOT -->
+<section class="contact" id="contact">
+
+    <div class="contact-header">
+        <div class="small-title">GET IN TOUCH</div>
+
+        <h2 class="section-title">
+            Let's design your dream space.
+        </h2>
+
+        <p class="section-text">
+            Have a question, suggestion or design idea?
+            We'd love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-box">
+
+        <div class="contact-info">
+            <h3>Nestora</h3>
+
+            <p>
+                A place where beautiful ideas become
+                beautiful spaces.
+            </p>
+
+            <p>
+                Email: hello@nestora.com
+            </p>
+        </div>
+
+       
+<form class="contact-form" id="contactForm">
+
+    {% csrf_token %}
+
+    <input type="text" name="name"
+           placeholder="Your Name" required>
+
+    <input type="email" name="email"
+           placeholder="Your Email" required>
+
+    <input type="text" name="subject"
+           placeholder="Subject" required>
+
+    <textarea name="message"
+              placeholder="Your Message"
+              required></textarea>
+
+    <button type="submit" id="contactSubmit">
+        Send Message →
+    </button>
+
+</form>
+</div>
+</section>
+<script>
+document.getElementById("contactForm").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const form = this;
+    const formData = new FormData(form);
+
+    try {
+        const response = await fetch("/contact/", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        if (response.ok && data.success) {
+            alert(data.message);
+            form.reset();
+        } else {
+            alert(data.message || "Something went wrong. Please try again.");
+        }
+    } catch (error) {
+        alert("Unable to submit your message. Please try again.");
+    }
+});
+</script>
+<div class="chatbot-button" id="chatbotButton">
+    💬
+</div>
+
+<div class="chatbot-box" id="chatbotBox">
+
+    <div class="chatbot-header">
+        <div>
+            <strong>Nestora Assistant</strong>
+            <small>Design your dream space</small>
+        </div>
+
+        <button id="closeChat">×</button>
+    </div>
+
+    <div class="chatbot-messages" id="chatMessages">
+
+        <div class="bot-message">
+            Hi! 👋 I'm your Nestora Assistant.
+            <br><br>
+            Tell me about your room and budget, and I'll help
+            you with interior ideas.
+        </div>
+
+    </div>
+
+    <div class="chatbot-input">
+
+        <input
+            type="text"
+            id="chatInput"
+            placeholder="Ask about your interior..."
+        >
+
+        <button id="sendMessage">
+            ➤
+        </button>
+
+    </div>
+
+</div>
+<script>
+const chatbotButton = document.getElementById("chatbotButton");
+const chatbotBox = document.getElementById("chatbotBox");
+const closeChat = document.getElementById("closeChat");
+const sendMessage = document.getElementById("sendMessage");
+const chatInput = document.getElementById("chatInput");
+const chatMessages = document.getElementById("chatMessages");
+
+chatbotButton.addEventListener("click", function () {
+    chatbotBox.style.display = "flex";
+});
+
+closeChat.addEventListener("click", function () {
+    chatbotBox.style.display = "none";
+});
+
+sendMessage.addEventListener("click", sendChatMessage);
+
+chatInput.addEventListener("keypress", function (event) {
+    if (event.key === "Enter") {
+        sendChatMessage();
+    }
+});
+
+async function sendChatMessage() {
+
+    const message = chatInput.value.trim();
+
+    if (message === "") {
+        return;
+    }
+
+    // Show user's message
+    const userDiv = document.createElement("div");
+    userDiv.className = "user-message";
+    userDiv.textContent = message;
+
+    chatMessages.appendChild(userDiv);
+
+    chatInput.value = "";
+
+    // Temporary typing message
+    const typingDiv = document.createElement("div");
+    typingDiv.className = "bot-message";
+    typingDiv.textContent = "Nestora is thinking...";
+
+    chatMessages.appendChild(typingDiv);
+
+    chatMessages.scrollTop = chatMessages.scrollHeight;
+
+    try {
+
+        const response = await fetch("/chat", {
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json",
+                "X-CSRFToken": (document.querySelector('[name=csrfmiddlewaretoken]') || {}).value || ""
+            },
+
+            body: JSON.stringify({
+                message: message
+            })
+        });
+
+        const data = await response.json();
+
+        // Remove typing message
+        typingDiv.remove();
+
+        // Create bot reply
+        const botDiv = document.createElement("div");
+        botDiv.className = "bot-message";
+
+     botDiv.innerHTML = data.reply.replace(/\n/g, "<br>");
+        chatMessages.appendChild(botDiv);
+
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+
+    } catch (error) {
+
+        typingDiv.remove();
+
+        const errorDiv = document.createElement("div");
+        errorDiv.className = "bot-message";
+
+        errorDiv.textContent =
+            "Sorry! Nestora is unable to connect right now.";
+
+        chatMessages.appendChild(errorDiv);
+
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+    }
+}
+</script>
+<script>
+document.getElementById("reviewForm").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const form = this;
+    const formData = new FormData(form);
+
+    try {
+        const response = await fetch("/review/", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        if (response.ok && data.success) {
+            alert(data.message);
+            form.reset();
+        } else {
+            alert(data.message || "Something went wrong.");
+        }
+
+    } catch (error) {
+        alert("Unable to submit your review. Please try again.");
+    }
+});
+</script>
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>Nestora</h2>
+            <p>Design Your Dream Space</p>
+        </div>
+
+        <div class="footer-links">
+           <a href="#home">Home</a>
+           <a href="#room-styles">Explore</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Nestora. All Rights Reserved.</p>
+    </div>
+
+</footer>
+<script>
+const roomImageInput = document.getElementById("roomImage");
+const roomImagePreview = document.getElementById("roomImagePreview");
+
+roomImageInput.addEventListener("change", function () {
+    const file = this.files[0];
+
+    if (!file) return;
+
+    if (!file.type.startsWith("image/")) {
+        roomImagePreview.innerHTML =
+            "<p>Please select a valid image file.</p>";
+        return;
+    }
+
+    const imageURL = URL.createObjectURL(file);
+
+    roomImagePreview.innerHTML = `
+        <img src="${imageURL}" alt="Uploaded room preview">
+        <br>
+        <button onclick="removeRoomImage()">Remove Image</button>
+    `;
+});
+
+function removeRoomImage() {
+    roomImageInput.value = "";
+    roomImagePreview.innerHTML =
+        "<p>Your room image preview will appear here.</p>";
+}
+</script>
+<script>
+// Take Photo: opens the phone camera where the browser allows it, otherwise the normal file picker.
+(function () {
+    const cameraInput = document.getElementById("roomImageCamera");
+    const takeBtn = document.getElementById("takeRoomPhotoBtn");
+    if (!cameraInput || !takeBtn) return;
+
+    takeBtn.addEventListener("click", function () { cameraInput.click(); });
+
+    cameraInput.addEventListener("change", function () {
+        const file = this.files[0];
+        if (!file) return;
+        try {
+            const transfer = new DataTransfer();
+            transfer.items.add(file);
+            roomImageInput.files = transfer.files;
+            roomImageInput.dispatchEvent(new Event("change"));
+        } catch (e) {
+            // Very old browsers: show the preview directly.
+            if (!file.type.startsWith("image/")) return;
+            roomImagePreview.innerHTML = '<img src="' + URL.createObjectURL(file) + '" alt="Uploaded room preview">';
+        }
+    });
+})();
+</script>
+<script>
+const roomStyleSelect = document.getElementById("roomStyleSelect");
+const showRoomStyles = document.getElementById("showRoomStyles");
+const roomStyleResults = document.getElementById("roomStyleResults");
+
+const roomStylesData = {
+    bedroom: [
+    {
+        name: "Modern Bedroom",
+        image: "https://images.unsplash.com/photo-1765547090903-348b711f0eee?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Minimalist Bedroom",
+        image: "https://images.unsplash.com/photo-1750420556288-d0e32a6f517b?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Luxury Bedroom",
+        image: "https://images.unsplash.com/photo-1760072513376-67a46aab0fd1?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Bohemian Bedroom",
+        image: "https://images.unsplash.com/photo-1686003571789-d60e9d0de1ca?auto=format&fit=crop&w=600"
+    }
+],
+
+   living: [
+    {
+        name: "Modern Living Room",
+        image: "https://images.unsplash.com/photo-1724582586529-62622e50c0b3?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Minimalist Living Room",
+        image: "https://images.unsplash.com/photo-1778604285003-123ad8f399fb?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Traditional Living Room",
+        image: "https://images.unsplash.com/photo-1780245996736-db2a1e6a2bc2?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Luxury Living Room",
+        image: "https://images.unsplash.com/photo-1776362355123-ca966d36e29c?auto=format&fit=crop&w=600"
+    }
+],
+    kitchen: [
+    {
+        name: "Modular Kitchen",
+        image: "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Minimalist Kitchen",
+        image: "https://amazingarchitecture.com/storage/files/1/architecture-firms/23dc-architects/silhouette/silhouette_23dc_architects_nawanshahr-17.jpg"
+    },
+    {
+        name: "Modern Kitchen",
+        image: "https://volzero.com/img/article/101409_91827.jpg"
+    },
+    {
+        name: "Traditional Indian Kitchen",
+        image: "https://assets.architecturaldigest.in/photos/66a76c2c5e9d5052b6968c31/master/w_1600%2Cc_limit/9.jpg"
+    }
+],
+
+    bathroom: [
+    {
+        name: "Modern Bathroom",
+        image: "https://images.unsplash.com/photo-1756079664354-34944e001f6d?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Luxury Bathroom",
+        image: "https://images.unsplash.com/photo-1754359667692-34308056cf0e?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Minimalist Bathroom",
+        image: "https://images.unsplash.com/photo-1754574741164-a41418029cfb?auto=format&fit=crop&w=600"
+    },
+    {
+        name: "Natural Spa Bathroom",
+        image: "https://images.unsplash.com/photo-1763485957127-5645e9348426?auto=format&fit=crop&w=600"
+    }
+]
+};
+
+
+function selectRoom(room) {
+
+    roomStyleSelect.value = room;
+
+    showRoomStyles.click();
+
+    document.getElementById("room-styles").scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+showRoomStyles.addEventListener("click", function () {
+    const selectedRoom = roomStyleSelect.value;
+
+    if (!selectedRoom) {
+        roomStyleResults.innerHTML =
+            "<p>Please select a room first.</p>";
+        return;
+    }
+
+    const styles = roomStylesData[selectedRoom];
+
+    roomStyleResults.innerHTML = `
+        <h3>Suggested Styles</h3>
+        <div class="room-style-list">
+            ${styles.map(style => `
+    <div class="room-style-item">
+        <img src="${style.image}" alt="${style.name}">
+        <h4>${style.name}</h4>
+
+        <button class="view-design-btn"
+            onclick="viewDesign('${style.name}')">
+            View Design
+        </button>
+    </div>
+`).join("")}
+                </div>
+    `;
+});
+
+window.viewDesign = function(styleName) {
+
+    const details = document.getElementById("designDetails");
+
+    const designInfo = {
+
+        "Modern Bedroom": {
+            color: "White, Beige and Light Brown",
+            furniture: "Modern Bed, Wardrobe and Side Tables",
+            decor: "Soft Lighting, Indoor Plants and Curtains",
+            wall: "Simple Textured Accent Wall"
+        },
+
+        "Luxury Bedroom": {
+            color: "Gold, Cream and Brown",
+            furniture: "Luxury Bed and Designer Wardrobe",
+            decor: "Chandeliers, Rugs and Decorative Lamps",
+            wall: "Marble or Designer Wall Panels"
+        },
+
+        "Minimalist Bedroom": {
+            color: "White, Grey and Beige",
+            furniture: "Simple Bed, Compact Wardrobe and Side Tables",
+            decor: "Indoor Plants, Soft Lamps and Simple Curtains",
+            wall: "Plain White or Light Textured Wall"
+        },
+
+        "Traditional Bedroom": {
+            color: "Cream, Brown and Maroon",
+            furniture: "Wooden Bed and Traditional Wardrobe",
+            decor: "Traditional Lamps, Cushions and Wooden Decor",
+            wall: "Decorative Wooden or Patterned Wall"
+        },
+        "Bohemian Bedroom": {
+    color: "Terracotta, Beige and Warm Brown",
+    furniture: "Wooden Bed, Rattan Chairs and Natural Furniture",
+    decor: "Macrame Wall Hangings, Indoor Plants and Woven Rugs",
+    wall: "Bohemian Patterned or Textured Accent Wall"
+},
+        "Modern Living Room": {
+            color: "White, Beige and Light Brown",
+            furniture: "Modern Sofa, Coffee Table and TV Unit",
+            decor: "Indoor Plants, Floor Lamps and Soft Cushions",
+            wall: "Modern Textured Accent Wall"
+        },
+
+        "Minimalist Living Room": {
+            color: "White, Grey and Soft Beige",
+            furniture: "Simple Sofa, Wooden Table and Minimal TV Unit",
+            decor: "Simple Curtains, Plants and Minimal Lamps",
+            wall: "Plain White or Light Grey Wall"
+        },
+
+        "Traditional Living Room": {
+            color: "Brown, Cream and Maroon",
+            furniture: "Traditional Wooden Sofa and Centre Table",
+            decor: "Indian Rugs, Decorative Lamps and Cushions",
+            wall: "Traditional Patterned Wall"
+        },
+
+        "Luxury Living Room": {
+            color: "Gold, Cream and Dark Brown",
+            furniture: "Luxury Sofa, Marble Table and Designer TV Unit",
+            decor: "Chandeliers, Premium Rugs and Decorative Vases",
+            wall: "Marble or Designer Wall Panels"
+        },
+
+        "Modular Kitchen": {
+            color: "White, Grey and Wooden Brown",
+            furniture: "Modular Cabinets, Kitchen Island and Storage Units",
+            decor: "Pendant Lights, Indoor Plants and Stylish Accessories",
+            wall: "Glossy Tiles or Modern Backsplash"
+        },
+
+        "Minimalist Kitchen": {
+            color: "White, Beige and Light Grey",
+            furniture: "Simple Cabinets and Space-Saving Storage",
+            decor: "Minimal Accessories and Simple Lighting",
+            wall: "Plain Tiles or Simple Backsplash"
+        },
+
+        "Modern Kitchen": {
+            color: "Black, White and Grey",
+            furniture: "Modern Cabinets, Kitchen Island and Built-in Appliances",
+            decor: "Pendant Lights and Modern Accessories",
+            wall: "Marble or Glass Backsplash"
+        },
+
+        "Traditional Indian Kitchen": {
+            color: "Wooden Brown, Cream and Terracotta",
+            furniture: "Wooden Cabinets and Traditional Storage",
+            decor: "Brass Accessories and Traditional Containers",
+            wall: "Patterned Tiles or Traditional Backsplash"
+        },
+
+        "Modern Bathroom": {
+            color: "White, Grey and Light Blue",
+            furniture: "Modern Vanity, Storage Cabinets and Mirror",
+            decor: "LED Lights, Indoor Plants and Soft Towels",
+            wall: "Modern Textured Tiles"
+        },
+
+        "Luxury Bathroom": {
+            color: "Gold, Cream and Marble White",
+            furniture: "Luxury Bathtub, Designer Vanity and Cabinets",
+            decor: "Decorative Mirrors, Chandeliers and Premium Accessories",
+            wall: "Marble Wall Tiles"
+        },
+
+        "Minimalist Bathroom": {
+            color: "White, Beige and Light Grey",
+            furniture: "Simple Vanity and Space-Saving Cabinets",
+            decor: "Minimal Accessories and Soft Lighting",
+            wall: "Plain Light-Coloured Tiles"
+        },
+
+        "Natural Spa Bathroom": {
+            color: "Green, Beige and Wooden Brown",
+            furniture: "Wooden Vanity and Natural Storage",
+            decor: "Indoor Plants, Bamboo Accessories and Soft Lighting",
+            wall: "Natural Stone or Wooden Finish Tiles"
+        }
+    };
+
+    const info = designInfo[styleName];
+
+    if (!info) {
+        details.innerHTML = `<h2>${styleName}</h2>`;
+        return;
+    }
+
+    details.innerHTML = `
+        <h2>${styleName}</h2>
+
+        <h3>Colour Palette</h3>
+        <p>${info.color}</p>
+
+        <h3>Furniture Ideas</h3>
+        <p>${info.furniture}</p>
+
+        <h3>Decoration Ideas</h3>
+        <p>${info.decor}</p>
+
+        <h3>Wall Design Ideas</h3>
+        <p>${info.wall}</p>
+    `;
+
+    details.scrollIntoView({behavior: "smooth"});
+};
+</script>
+<script>
+document.getElementById("consultationForm").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const form = this;
+    const formData = new FormData(form);
+
+    try {
+        const response = await fetch("/consultation/", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        if (response.ok && data.success) {
+            alert(data.message);
+            form.reset();
+        } else {
+            alert(data.message || "Something went wrong.");
+        }
+
+    } catch (error) {
+        alert("Unable to book consultation. Please try again.");
+    }
+});
+</script>
+<script>
+document.getElementById("newsletterForm").addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const form = this;
+    const formData = new FormData(form);
+
+    try {
+        const response = await fetch("/newsletter/", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        alert(data.message);
+
+        if (response.ok && data.success) {
+            form.reset();
+        }
+
+    } catch (error) {
+        alert("Unable to subscribe. Please try again.");
+    }
+});
+</script>
+<script>
+async function submitAuthForm(formId, url) {
+    const form = document.getElementById(formId);
+
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
+
+        const formData = new FormData(form);
+
+        try {
+            const response = await fetch(url, {
+                method: "POST",
+                body: formData
+            });
+
+            const data = await response.json();
+
+            alert(data.message);
+if (response.ok && data.success) {
+    form.reset();
+    window.location.reload();
+}
+
+        } catch (error) {
+            alert("Something went wrong. Please try again.");
+        }
+    });
+}
+
+submitAuthForm("signupForm", "/signup/");
+submitAuthForm("loginForm", "/login/");
+</script>
+
+<script>
+async function logoutUser() {
+    try {
+        const response = await fetch("/logout/", {
+            method: "POST",
+            headers: {
+                "X-CSRFToken": document.querySelector(
+                    '[name=csrfmiddlewaretoken]'
+                ).value
+            }
+        });
+
+        const data = await response.json();
+
+        if (data.success) {
+            alert(data.message);
+            window.location.reload();
+        }
+
+    } catch (error) {
+        alert("Logout failed. Please try again.");
+    }
+}
+</script>
+<script>
+async function addToWishlist(name, image, link) {
+
+    const formData = new FormData();
+
+    formData.append("product_name", name);
+    formData.append("product_image", image);
+    formData.append("product_link", link);
+
+    try {
+        const response = await fetch("/wishlist/add/", {
+            method: "POST",
+            body: formData,
+            headers: {
+                "X-CSRFToken": document.querySelector(
+                    '[name=csrfmiddlewaretoken]'
+                ).value
+            }
+        });
+
+        const data = await response.json();
+
+        alert(data.message);
+
+    } catch (error) {
+        alert("Something went wrong. Please try again.");
+    }
+}
+</script>

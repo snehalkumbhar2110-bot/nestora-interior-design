@@ -1,0 +1,57 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<div class="s-eyebrow">Your account</div>
+<h1 class="s-title">My Dashboard</h1>
+
+<div class="s-stats">
+    <div class="s-stat"><b>{{ photo_count }}</b>Room photos</div>
+    <div class="s-stat"><b>{{ design_count }}</b>Saved designs</div>
+    <div class="s-stat"><b>{{ wishlist_count }}</b>Wishlist items</div>
+</div>
+
+<div class="s-card">
+    <h2>Profile</h2>
+    <ul class="s-list">
+        <li><strong>Username:</strong> {{ user.username }}</li>
+        <li><strong>Email:</strong> {{ user.email|default:"Not provided" }}</li>
+        <li><strong>Member since:</strong> {{ user.date_joined|date:"d M Y" }}</li>
+    </ul>
+</div>
+
+<div class="s-card">
+    <h2>Recent room photos</h2>
+    <div class="s-grid">{% for p in photos %}
+        <div class="s-photo-card"><img src="{% url 'private_media' 'photo' p.pk %}" alt="Room photo" loading="lazy"><div class="body"><span class="s-muted">{{ p.uploaded_at|date:"d M Y" }}</span></div></div>
+    {% empty %}<p class="s-muted">No photos yet. <a href="{% url 'studio' %}">Upload one in the Design Studio.</a></p>{% endfor %}</div>
+</div>
+
+<div class="s-card">
+    <h2>Recent designs</h2>
+    <div class="s-grid">{% for d in designs %}
+        <a href="{% url 'design_detail' d.pk %}" style="text-decoration:none;color:inherit"><div class="s-photo-card"><img src="{% url 'private_media' 'design' d.pk %}" alt="Saved design" loading="lazy"><div class="body"><span class="s-badge">{{ d.get_mode_display }}</span></div></div></a>
+    {% empty %}<p class="s-muted">No saved designs yet.</p>{% endfor %}</div>
+    <p style="margin-top:12px"><a class="s-btn alt small" href="{% url 'gallery' %}">Open My Gallery</a></p>
+</div>
+
+<div class="s-card">
+    <h2>Saved ideas (favourites)</h2>
+    <div class="s-grid">{% for d in favourites %}
+        <a href="{% url 'design_detail' d.pk %}" style="text-decoration:none;color:inherit"><div class="s-photo-card"><img src="{% url 'private_media' 'design' d.pk %}" alt="Favourite design" loading="lazy"><div class="body"><span>★ Favourite</span></div></div></a>
+    {% empty %}<p class="s-muted">No favourites yet.</p>{% endfor %}</div>
+</div>
+
+<div class="s-card">
+    <h2>Wishlist</h2>
+    <ul class="s-list">{% for w in wishlist %}
+        <li>{% if w.product_link %}<a href="{{ w.product_link }}" target="_blank" rel="noopener noreferrer">{{ w.product_name }}</a>{% else %}{{ w.product_name }}{% endif %}</li>
+    {% empty %}<li class="s-muted">Your wishlist is empty.</li>{% endfor %}</ul>
+    <p style="margin-top:12px"><a class="s-btn alt small" href="{% url 'my_wishlist' %}">Open full wishlist</a></p>
+</div>
+
+<div class="s-card">
+    <h2>Consultation requests</h2>
+    <ul class="s-list">{% for c in consultations %}
+        <li><strong>{{ c.room_type }}</strong> · {{ c.preferred_date|date:"d M Y" }}{% if c.preferred_time %} at {{ c.preferred_time }}{% endif %} · Budget {{ c.budget }}</li>
+    {% empty %}<li class="s-muted">No consultation requests yet. <a href="/#consultation">Book one</a>. Requests made while logged in appear here.</li>{% endfor %}</ul>
+</div>
+{% endblock %}

@@ -1,0 +1,17 @@
+<div class="s-grid">
+{% for p in products %}
+    <div class="s-product">
+        <div class="icon" aria-hidden="true">{{ p.icon }}</div>
+        <strong>{{ p.name }}</strong>
+        <span class="s-badge">{{ p.category }}</span>
+        <span class="price">About ₹{{ p.price_fmt }}</span>
+        <div class="s-row">
+            <a class="s-btn small" href="{{ p.links.amazon }}" target="_blank" rel="noopener noreferrer">Amazon India</a>
+            <a class="s-btn small alt" href="{{ p.links.ikea }}" target="_blank" rel="noopener noreferrer">IKEA India</a>
+        </div>
+    </div>
+{% empty %}
+    <p class="s-muted">No ideas fit that budget. Try a higher budget.</p>
+{% endfor %}
+</div>
+<p class="s-muted" style="margin-top:10px">Prices are approximate estimates, not live prices or stock levels. The buttons open a search on the shop's website.</p>

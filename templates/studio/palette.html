@@ -1,0 +1,24 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<div class="s-eyebrow">Colour made easy</div>
+<h1 class="s-title">Colour Palette Generator</h1>
+<p class="s-lead">Choose a room, a style and (optionally) a colour you love. You get wall colours, matching furniture colours and complementary shades with HEX codes.</p>
+
+<form class="s-card s-form" method="get" action="{% url 'colour_palette' %}">
+    <div class="s-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+        <div><label for="room">Room type</label>
+            <select name="room" id="room">{% for key, label in rooms.items %}<option value="{{ key }}" {% if room == key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+        <div><label for="style">Interior style</label>
+            <select name="style" id="style">{% for key, data in styles.items %}<option value="{{ key }}" {% if style == key %}selected{% endif %}>{{ data.label }}</option>{% endfor %}</select></div>
+        <div><label for="colour_name">Preferred colour</label>
+            <select name="colour_name" id="colour_name"><option value="">None</option>{% for c in colour_names %}<option value="{{ c }}" {% if colour == c %}selected{% endif %}>{{ c|title }}</option>{% endfor %}</select></div>
+    </div>
+    <div style="margin-top:16px"><button class="s-btn" type="submit">Generate Palette</button></div>
+</form>
+
+<div class="s-card">
+    <h2>{{ palette.style }} {{ palette.room }} palette</h2>
+    {% include "studio/_palette_block.html" %}
+</div>
+{% endblock %}
+{% block scripts %}{% load static %}<script src="{% static 'js/swatches.js' %}"></script>{% endblock %}

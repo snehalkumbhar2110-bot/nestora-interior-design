@@ -1,0 +1,29 @@
+{% extends "studio/base.html" %}
+{% load static %}
+{% block content %}
+<div class="s-eyebrow">{{ room_label }}</div>
+<h1 class="s-title">Compare designs</h1>
+<p class="s-lead">Your original photo next to your saved design, and colour &amp; mood previews of the same photo in every style. These style previews are made on the fly and are not saved.</p>
+
+<div class="s-card">
+    <h2>Original vs your saved design ({{ style_label }})</h2>
+    <div class="s-compare" id="compare">
+        <img src="{{ result_url }}" alt="Your saved design">
+        <img class="top" id="compareTop" src="{{ original_url }}" alt="Your original room photo">
+        <span class="tag l">Original</span><span class="tag r">Design</span>
+    </div>
+    <input class="s-compare-range" id="compareRange" type="range" min="0" max="100" value="50" aria-label="Drag to compare original and design">
+</div>
+
+<div class="s-card">
+    <h2>Same photo, different styles</h2>
+    <div class="s-grid">
+        <div class="s-photo-card"><img src="{{ original_url }}" alt="Original photo"><div class="body"><strong>Original</strong></div></div>
+        {% for s in style_previews %}
+            <div class="s-photo-card"><img src="{{ s.url }}" alt="{{ s.label }} style preview" loading="lazy"><div class="body"><strong>{{ s.label }}</strong><span class="s-badge">Colour &amp; mood preview</span></div></div>
+        {% endfor %}
+    </div>
+</div>
+<a class="s-btn alt" href="{% url 'design_detail' design.pk %}">← Back to design</a>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/compare.js' %}"></script>{% endblock %}

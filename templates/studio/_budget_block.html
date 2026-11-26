@@ -1,0 +1,15 @@
+<div class="s-budget-layout">
+    <div class="s-donut" style="background:{{ plan.donut }}" role="img" aria-label="Budget split chart">
+        <div class="s-donut-label">₹{{ plan.total_fmt }}</div>
+    </div>
+    <div>
+        {% for row in plan.rows %}
+            <div class="s-budget-row">
+                <div class="top"><span><span class="s-dot" style="background:{{ row.colour }}"></span><strong>{{ row.name }}</strong> ({{ row.percent }}%)</span><strong>₹{{ row.amount_fmt }}</strong></div>
+                <div class="s-bar"><span style="width:{{ row.percent }}%;background:{{ row.colour }}"></span></div>
+                <div class="s-muted" style="font-size:12px;margin-top:3px">{{ row.note }}</div>
+            </div>
+        {% endfor %}
+    </div>
+</div>
+<p class="s-muted" style="margin-top:10px">These are planning estimates, not quotes. Real costs depend on the city, brand and materials.</p>

@@ -1,0 +1,27 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<div class="s-eyebrow">Plan before you spend</div>
+<h1 class="s-title">Interior Design Budget Planner</h1>
+<p class="s-lead">Enter your total budget and choose a room to see an approximate split.</p>
+
+<form class="s-card s-form" method="get" action="{% url 'budget_planner' %}">
+    <label for="room">Room type</label>
+    <select name="room" id="room">
+        {% for key, label in rooms.items %}<option value="{{ key }}" {% if room == key %}selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select>
+    <label for="budget">Total budget in ₹</label>
+    <input type="text" inputmode="numeric" name="budget" id="budget" placeholder="e.g. 50000" value="{{ budget_raw }}" required>
+    {% if error %}<div class="s-pick-error">{{ error }}</div>{% endif %}
+    <div style="margin-top:16px"><button class="s-btn" type="submit">Calculate</button></div>
+</form>
+
+{% if plan %}
+<div class="s-card">
+    <h2>{{ plan.room }} budget: ₹{{ plan.total_fmt }}</h2>
+    {% include "studio/_budget_block.html" %}
+    <div class="s-row" style="margin-top:14px">
+        <a class="s-btn alt" href="{% url 'recommendations' %}?room={{ room }}&budget={{ plan.total }}">See product ideas for this budget</a>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,7 @@
+# OPTIONAL: real local AI image-to-image (free, but a big download and slow on CPU).
+# Install only if you want it:  pip install -r requirements-ai.txt
+torch
+diffusers
+transformers
+accelerate
+safetensors

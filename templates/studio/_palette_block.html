@@ -1,0 +1,23 @@
+<h3>Wall colours</h3>
+<div class="s-swatches">{% for c in palette.walls %}
+    <div class="s-swatch"><div class="chip" style="background:{{ c.hex }}"></div>
+    <div class="meta"><span class="hex">{{ c.hex }}</span><br>{{ c.label }}<br><button type="button" class="s-copy" data-hex="{{ c.hex }}">Copy</button></div></div>
+{% endfor %}</div>
+
+<h3 style="margin-top:18px">Matching furniture colours</h3>
+<div class="s-swatches">{% for c in palette.furniture %}
+    <div class="s-swatch"><div class="chip" style="background:{{ c.hex }}"></div>
+    <div class="meta"><span class="hex">{{ c.hex }}</span><br>{{ c.label }}<br><button type="button" class="s-copy" data-hex="{{ c.hex }}">Copy</button></div></div>
+{% endfor %}</div>
+
+<h3 style="margin-top:18px">Complementary shades</h3>
+<div class="s-swatches">{% for c in palette.complementary %}
+    <div class="s-swatch"><div class="chip" style="background:{{ c.hex }}"></div>
+    <div class="meta"><span class="hex">{{ c.hex }}</span><br>{{ c.label }}<br><button type="button" class="s-copy" data-hex="{{ c.hex }}">Copy</button></div></div>
+{% endfor %}</div>
+
+<h3 style="margin-top:18px">Accent colours</h3>
+<div class="s-swatches">{% for c in palette.accents %}
+    <div class="s-swatch"><div class="chip" style="background:{{ c.hex }}"></div>
+    <div class="meta"><span class="hex">{{ c.hex }}</span><br>{{ c.label }}<br><button type="button" class="s-copy" data-hex="{{ c.hex }}">Copy</button></div></div>
+{% endfor %}</div>

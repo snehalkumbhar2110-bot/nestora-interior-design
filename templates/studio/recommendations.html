@@ -1,0 +1,21 @@
+{% extends "studio/base.html" %}
+{% block content %}
+<div class="s-eyebrow">Furniture and décor</div>
+<h1 class="s-title">Product Recommendations</h1>
+<p class="s-lead">Ideas that suit your room, style and budget, with links to Amazon India and IKEA India.</p>
+
+<form class="s-card s-form" method="get" action="{% url 'recommendations' %}">
+    <div class="s-grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+        <div><label for="room">Room type</label>
+            <select name="room" id="room">{% for key, label in rooms.items %}<option value="{{ key }}" {% if room == key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+        <div><label for="style">Interior style</label>
+            <select name="style" id="style">{% for key, data in styles.items %}<option value="{{ key }}" {% if style == key %}selected{% endif %}>{{ data.label }}</option>{% endfor %}</select></div>
+        <div><label for="budget">Budget in ₹ (optional)</label>
+            <input type="text" inputmode="numeric" name="budget" id="budget" value="{{ budget_raw }}" placeholder="e.g. 50000"></div>
+    </div>
+    {% if error %}<div class="s-pick-error">{{ error }}</div>{% endif %}
+    <div style="margin-top:16px"><button class="s-btn" type="submit">Show Ideas</button></div>
+</form>
+
+{% include "studio/_products_block.html" %}
+{% endblock %}

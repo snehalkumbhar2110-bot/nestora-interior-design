@@ -4,3 +4,5 @@ Pillow>=11.3
 numpy>=2.0
 requests>=2.31
 beautifulsoup4>=4.12
+gunicorn
+whitenoise
